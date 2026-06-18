@@ -1,0 +1,3836 @@
+{
+  "tags": {
+    "COMP-001": [
+      {
+        "tag_id": "COMP1_VIB",
+        "description": "Outboard Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "COMP1_TEMP",
+        "description": "Bearing Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP1_DISCH_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP1_LUBE_PRES",
+        "description": "Lube Oil Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 6.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "COMP-002": [
+      {
+        "tag_id": "COMP2_VIB",
+        "description": "Outboard Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "COMP2_TEMP",
+        "description": "Bearing Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP2_DISCH_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP2_LUBE_PRES",
+        "description": "Lube Oil Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 6.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "PMP-003": [
+      {
+        "tag_id": "PMP3_FLOW",
+        "description": "Cooling Water Flow",
+        "unit": "m³/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP3_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP3_MOTOR_TEMP",
+        "description": "Motor Winding Temperature",
+        "unit": "°C",
+        "range_min": 30.0,
+        "range_max": 150.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      },
+      {
+        "tag_id": "PMP3_VIB",
+        "description": "Pump Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      }
+    ],
+    "TRB-001": [
+      {
+        "tag_id": "TRB1_EGT",
+        "description": "Exhaust Gas Temperature",
+        "unit": "°C",
+        "range_min": 200.0,
+        "range_max": 650.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "TRB1_RPM",
+        "description": "Shaft Speed",
+        "unit": "RPM",
+        "range_min": 0,
+        "range_max": 15000,
+        "data_type": "integer",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "TRB1_VIB",
+        "description": "Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 12.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "TRB1_FUEL_FLOW",
+        "description": "Fuel Flow Rate",
+        "unit": "kg/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "BLR-005": [
+      {
+        "tag_id": "BLR5_STEAM_PRES",
+        "description": "Main Steam Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      },
+      {
+        "tag_id": "BLR5_DRUM_LVL",
+        "description": "Drum Water Level",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "BLR5_FLUE_TEMP",
+        "description": "Flue Gas Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "BLR5_FEED_FLOW",
+        "description": "Feedwater Flow",
+        "unit": "t/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "COMP-003": [
+      {
+        "tag_id": "COMP3_VIB",
+        "description": "Outboard Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "COMP3_TEMP",
+        "description": "Bearing Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP3_DISCH_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP3_LUBE_PRES",
+        "description": "Lube Oil Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 6.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "COMP-004": [
+      {
+        "tag_id": "COMP4_VIB",
+        "description": "Outboard Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "COMP4_TEMP",
+        "description": "Bearing Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP4_DISCH_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "COMP4_LUBE_PRES",
+        "description": "Lube Oil Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 6.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "PMP-001": [
+      {
+        "tag_id": "PMP1_FLOW",
+        "description": "Cooling Water Flow",
+        "unit": "m³/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP1_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP1_MOTOR_TEMP",
+        "description": "Motor Winding Temperature",
+        "unit": "°C",
+        "range_min": 30.0,
+        "range_max": 150.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      },
+      {
+        "tag_id": "PMP1_VIB",
+        "description": "Pump Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      }
+    ],
+    "PMP-002": [
+      {
+        "tag_id": "PMP2_FLOW",
+        "description": "Cooling Water Flow",
+        "unit": "m³/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP2_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP2_MOTOR_TEMP",
+        "description": "Motor Winding Temperature",
+        "unit": "°C",
+        "range_min": 30.0,
+        "range_max": 150.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      },
+      {
+        "tag_id": "PMP2_VIB",
+        "description": "Pump Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      }
+    ],
+    "PMP-004": [
+      {
+        "tag_id": "PMP4_FLOW",
+        "description": "Feedwater Flow",
+        "unit": "m³/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP4_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP4_MOTOR_TEMP",
+        "description": "Motor Winding Temperature",
+        "unit": "°C",
+        "range_min": 30.0,
+        "range_max": 150.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      },
+      {
+        "tag_id": "PMP4_VIB",
+        "description": "Pump Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      }
+    ],
+    "PMP-005": [
+      {
+        "tag_id": "PMP5_FLOW",
+        "description": "Lube Oil Flow",
+        "unit": "L/min",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP5_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP5_MOTOR_TEMP",
+        "description": "Motor Winding Temperature",
+        "unit": "°C",
+        "range_min": 30.0,
+        "range_max": 150.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      },
+      {
+        "tag_id": "PMP5_VIB",
+        "description": "Pump Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      }
+    ],
+    "PMP-006": [
+      {
+        "tag_id": "PMP6_FLOW",
+        "description": "Condensate Flow",
+        "unit": "m³/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP6_PRES",
+        "description": "Discharge Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "PMP6_MOTOR_TEMP",
+        "description": "Motor Winding Temperature",
+        "unit": "°C",
+        "range_min": 30.0,
+        "range_max": 150.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      },
+      {
+        "tag_id": "PMP6_VIB",
+        "description": "Pump Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 15.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      }
+    ],
+    "TRB-002": [
+      {
+        "tag_id": "TRB2_EGT",
+        "description": "Exhaust Gas Temperature",
+        "unit": "°C",
+        "range_min": 200.0,
+        "range_max": 650.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "TRB2_RPM",
+        "description": "Shaft Speed",
+        "unit": "RPM",
+        "range_min": 0,
+        "range_max": 15000,
+        "data_type": "integer",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "TRB2_VIB",
+        "description": "Bearing Vibration",
+        "unit": "mm/s",
+        "range_min": 0.0,
+        "range_max": 12.0,
+        "data_type": "float",
+        "sample_rate_seconds": 1
+      },
+      {
+        "tag_id": "TRB2_FUEL_FLOW",
+        "description": "Fuel Flow Rate",
+        "unit": "kg/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "BLR-006": [
+      {
+        "tag_id": "BLR6_STEAM_PRES",
+        "description": "Main Steam Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "BLR6_DRUM_LVL",
+        "description": "Drum Water Level",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "BLR6_FLUE_TEMP",
+        "description": "Flue Gas Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "BLR6_FEED_FLOW",
+        "description": "Feedwater Flow",
+        "unit": "t/h",
+        "range_min": 0.0,
+        "range_max": 500.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "HEX-001": [
+      {
+        "tag_id": "HEX1_INLET_TEMP",
+        "description": "Hot Side Inlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX1_OUTLET_TEMP",
+        "description": "Hot Side Outlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX1_DIFF_PRES",
+        "description": "Differential Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "HEX-002": [
+      {
+        "tag_id": "HEX2_INLET_TEMP",
+        "description": "Oil Inlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX2_OUTLET_TEMP",
+        "description": "Oil Outlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX2_DIFF_PRES",
+        "description": "Differential Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "HEX-003": [
+      {
+        "tag_id": "HEX3_INLET_TEMP",
+        "description": "Air Inlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX3_OUTLET_TEMP",
+        "description": "Air Outlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX3_DIFF_PRES",
+        "description": "Differential Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "HEX-004": [
+      {
+        "tag_id": "HEX4_INLET_TEMP",
+        "description": "Feed Inlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX4_OUTLET_TEMP",
+        "description": "Feed Outlet Temperature",
+        "unit": "°C",
+        "range_min": 40.0,
+        "range_max": 120.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      },
+      {
+        "tag_id": "HEX4_DIFF_PRES",
+        "description": "Differential Pressure",
+        "unit": "bar",
+        "range_min": 0.0,
+        "range_max": 10.0,
+        "data_type": "float",
+        "sample_rate_seconds": 5
+      }
+    ],
+    "VLV-010": [
+      {
+        "tag_id": "VLV10_POS",
+        "description": "Valve Position",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "VLV-011": [
+      {
+        "tag_id": "VLV11_POS",
+        "description": "Valve Position",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "VLV-012": [
+      {
+        "tag_id": "VLV12_POS",
+        "description": "Valve Position",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "VLV-013": [
+      {
+        "tag_id": "VLV13_POS",
+        "description": "Valve Position",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "VLV-014": [
+      {
+        "tag_id": "VLV14_POS",
+        "description": "Valve Position",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ],
+    "VLV-015": [
+      {
+        "tag_id": "VLV15_POS",
+        "description": "Valve Position",
+        "unit": "%",
+        "range_min": 0.0,
+        "range_max": 100.0,
+        "data_type": "float",
+        "sample_rate_seconds": 10
+      }
+    ]
+  },
+  "live_values": {
+    "COMP-001": {
+      "asset_id": "COMP-001",
+      "values": [
+        {
+          "tag_id": "COMP1_VIB",
+          "value": 2.8,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP1_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP1_DISCH_PRES",
+          "value": 8.7,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP1_LUBE_PRES",
+          "value": 3.2,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "COMP-002": {
+      "asset_id": "COMP-002",
+      "values": [
+        {
+          "tag_id": "COMP2_VIB",
+          "value": 1.1,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP2_TEMP",
+          "value": 42.0,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP2_DISCH_PRES",
+          "value": 8.7,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP2_LUBE_PRES",
+          "value": 3.2,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "PMP-003": {
+      "asset_id": "PMP-003",
+      "values": [
+        {
+          "tag_id": "PMP3_FLOW",
+          "value": 312.5,
+          "unit": "m³/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:55Z"
+        },
+        {
+          "tag_id": "PMP3_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:55Z"
+        },
+        {
+          "tag_id": "PMP3_MOTOR_TEMP",
+          "value": 68.2,
+          "unit": "°C",
+          "quality": "stale",
+          "timestamp": "2026-06-08T10:15:00Z"
+        },
+        {
+          "tag_id": "PMP3_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "BLR-005": {
+      "asset_id": "BLR-005",
+      "values": [
+        {
+          "tag_id": "BLR5_STEAM_PRES",
+          "value": 72.5,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:55Z"
+        },
+        {
+          "tag_id": "BLR5_DRUM_LVL",
+          "value": 50.1,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:55Z"
+        },
+        {
+          "tag_id": "BLR5_FLUE_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "BLR5_FEED_FLOW",
+          "value": 312.5,
+          "unit": "t/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "COMP-003": {
+      "asset_id": "COMP-003",
+      "values": [
+        {
+          "tag_id": "COMP3_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP3_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP3_DISCH_PRES",
+          "value": 8.7,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP3_LUBE_PRES",
+          "value": 3.2,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "COMP-004": {
+      "asset_id": "COMP-004",
+      "values": [
+        {
+          "tag_id": "COMP4_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP4_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP4_DISCH_PRES",
+          "value": 8.7,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "COMP4_LUBE_PRES",
+          "value": 3.2,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "PMP-001": {
+      "asset_id": "PMP-001",
+      "values": [
+        {
+          "tag_id": "PMP1_FLOW",
+          "value": 312.5,
+          "unit": "m³/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP1_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP1_MOTOR_TEMP",
+          "value": 68.2,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP1_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "PMP-002": {
+      "asset_id": "PMP-002",
+      "values": [
+        {
+          "tag_id": "PMP2_FLOW",
+          "value": 312.5,
+          "unit": "m³/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP2_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP2_MOTOR_TEMP",
+          "value": 68.2,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP2_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "PMP-004": {
+      "asset_id": "PMP-004",
+      "values": [
+        {
+          "tag_id": "PMP4_FLOW",
+          "value": 312.5,
+          "unit": "m³/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP4_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP4_MOTOR_TEMP",
+          "value": 68.2,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP4_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "PMP-005": {
+      "asset_id": "PMP-005",
+      "values": [
+        {
+          "tag_id": "PMP5_FLOW",
+          "value": 58.2,
+          "unit": "L/min",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP5_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP5_MOTOR_TEMP",
+          "value": 68.2,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP5_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "PMP-006": {
+      "asset_id": "PMP-006",
+      "values": [
+        {
+          "tag_id": "PMP6_FLOW",
+          "value": 312.5,
+          "unit": "m³/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP6_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP6_MOTOR_TEMP",
+          "value": 68.2,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "PMP6_VIB",
+          "value": 1.4,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "TRB-001": {
+      "asset_id": "TRB-001",
+      "values": [
+        {
+          "tag_id": "TRB1_EGT",
+          "value": 452.2,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "TRB1_RPM",
+          "value": 14210,
+          "unit": "RPM",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "TRB1_VIB",
+          "value": 1.8,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "TRB1_FUEL_FLOW",
+          "value": 312.5,
+          "unit": "kg/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "TRB-002": {
+      "asset_id": "TRB-002",
+      "values": [
+        {
+          "tag_id": "TRB2_EGT",
+          "value": 452.2,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "TRB2_RPM",
+          "value": 14210,
+          "unit": "RPM",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "TRB2_VIB",
+          "value": 1.8,
+          "unit": "mm/s",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "TRB2_FUEL_FLOW",
+          "value": 312.5,
+          "unit": "kg/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "BLR-006": {
+      "asset_id": "BLR-006",
+      "values": [
+        {
+          "tag_id": "BLR6_STEAM_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "BLR6_DRUM_LVL",
+          "value": 50.1,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "BLR6_FLUE_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "BLR6_FEED_FLOW",
+          "value": 312.5,
+          "unit": "t/h",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "HEX-001": {
+      "asset_id": "HEX-001",
+      "values": [
+        {
+          "tag_id": "HEX1_INLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX1_OUTLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX1_DIFF_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "HEX-002": {
+      "asset_id": "HEX-002",
+      "values": [
+        {
+          "tag_id": "HEX2_INLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX2_OUTLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX2_DIFF_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "HEX-003": {
+      "asset_id": "HEX-003",
+      "values": [
+        {
+          "tag_id": "HEX3_INLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX3_OUTLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX3_DIFF_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "HEX-004": {
+      "asset_id": "HEX-004",
+      "values": [
+        {
+          "tag_id": "HEX4_INLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX4_OUTLET_TEMP",
+          "value": 74.3,
+          "unit": "°C",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        },
+        {
+          "tag_id": "HEX4_DIFF_PRES",
+          "value": 5.4,
+          "unit": "bar",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "VLV-010": {
+      "asset_id": "VLV-010",
+      "values": [
+        {
+          "tag_id": "VLV10_POS",
+          "value": 65.0,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "VLV-011": {
+      "asset_id": "VLV-011",
+      "values": [
+        {
+          "tag_id": "VLV11_POS",
+          "value": 65.0,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "VLV-012": {
+      "asset_id": "VLV-012",
+      "values": [
+        {
+          "tag_id": "VLV12_POS",
+          "value": 65.0,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "VLV-013": {
+      "asset_id": "VLV-013",
+      "values": [
+        {
+          "tag_id": "VLV13_POS",
+          "value": 65.0,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "VLV-014": {
+      "asset_id": "VLV-014",
+      "values": [
+        {
+          "tag_id": "VLV14_POS",
+          "value": 65.0,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    },
+    "VLV-015": {
+      "asset_id": "VLV-015",
+      "values": [
+        {
+          "tag_id": "VLV15_POS",
+          "value": 65.0,
+          "unit": "%",
+          "quality": "good",
+          "timestamp": "2026-06-08T11:59:58Z"
+        }
+      ]
+    }
+  },
+  "trends": {
+    "COMP1_VIB_trip_window": {
+      "tag_id": "COMP1_VIB",
+      "description": "Outboard Bearing Vibration — Trip Window",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-07T21:00:00Z",
+        "2026-06-07T21:10:00Z",
+        "2026-06-07T21:20:00Z",
+        "2026-06-07T21:30:00Z",
+        "2026-06-07T21:35:00Z",
+        "2026-06-07T21:40:00Z",
+        "2026-06-07T21:44:00Z",
+        "2026-06-07T21:47:00Z",
+        "2026-06-07T21:47:10Z"
+      ],
+      "values": [
+        3.1,
+        3.2,
+        3.4,
+        3.8,
+        4.2,
+        5.1,
+        5.3,
+        7.8,
+        9.4
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP1_TEMP_trip_window": {
+      "tag_id": "COMP1_TEMP",
+      "description": "Bearing Temperature — Trip Window",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-07T21:00:00Z",
+        "2026-06-07T21:10:00Z",
+        "2026-06-07T21:20:00Z",
+        "2026-06-07T21:30:00Z",
+        "2026-06-07T21:35:00Z",
+        "2026-06-07T21:40:00Z",
+        "2026-06-07T21:44:00Z",
+        "2026-06-07T21:47:00Z"
+      ],
+      "values": [
+        72.1,
+        73.4,
+        75.2,
+        78.6,
+        81.3,
+        84.1,
+        87.2,
+        91.5
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP1_LUBE_PRES_trip_window": {
+      "tag_id": "COMP1_LUBE_PRES",
+      "description": "Lube Oil Pressure — Trip Window",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-07T21:00:00Z",
+        "2026-06-07T21:10:00Z",
+        "2026-06-07T21:20:00Z",
+        "2026-06-07T21:30:00Z",
+        "2026-06-07T21:38:00Z",
+        "2026-06-07T21:40:00Z",
+        "2026-06-07T21:44:00Z",
+        "2026-06-07T21:47:00Z"
+      ],
+      "values": [
+        2.8,
+        2.7,
+        2.5,
+        2.1,
+        1.4,
+        1.3,
+        1.1,
+        0.9
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP1_VIB_normal_24h": {
+      "tag_id": "COMP1_VIB",
+      "description": "Outboard Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        2.5,
+        2.6,
+        2.5,
+        2.7,
+        2.8,
+        2.9,
+        2.8
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP2_VIB_normal_24h": {
+      "tag_id": "COMP2_VIB",
+      "description": "Outboard Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.1,
+        1.2,
+        1.1,
+        1.3,
+        1.2,
+        1.1,
+        1.2
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP2_TEMP_normal_24h": {
+      "tag_id": "COMP2_TEMP",
+      "description": "Bearing Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        41.2,
+        42.0,
+        42.1,
+        41.9,
+        42.3,
+        42.0,
+        42.2
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP3_FLOW_normal_24h": {
+      "tag_id": "PMP3_FLOW",
+      "description": "Cooling Water Flow — Normal 24h",
+      "unit": "m³/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        310.2,
+        312.5,
+        309.8,
+        311.4,
+        312.0,
+        313.1,
+        312.5
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP3_PRES_normal_24h": {
+      "tag_id": "PMP3_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.3,
+        5.4,
+        5.3,
+        5.5,
+        5.4,
+        5.4,
+        5.4
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP3_MOTOR_TEMP_normal_24h": {
+      "tag_id": "PMP3_MOTOR_TEMP",
+      "description": "Motor Winding Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        67.5,
+        68.2,
+        68.0,
+        68.5,
+        67.9,
+        68.2,
+        68.3
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB1_EGT_normal_24h": {
+      "tag_id": "TRB1_EGT",
+      "description": "Exhaust Gas Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        450.2,
+        452.1,
+        451.0,
+        453.5,
+        452.0,
+        451.8,
+        452.2
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB1_RPM_normal_24h": {
+      "tag_id": "TRB1_RPM",
+      "description": "Shaft Speed — Normal 24h",
+      "unit": "RPM",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        14200,
+        14210,
+        14190,
+        14220,
+        14205,
+        14200,
+        14212
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB1_VIB_normal_24h": {
+      "tag_id": "TRB1_VIB",
+      "description": "Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.8,
+        1.9,
+        1.8,
+        2.0,
+        1.9,
+        1.8,
+        1.9
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR5_STEAM_PRES_normal_24h": {
+      "tag_id": "BLR5_STEAM_PRES",
+      "description": "Main Steam Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        70.5,
+        71.2,
+        70.8,
+        72.0,
+        71.5,
+        71.9,
+        72.1
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR5_DRUM_LVL_normal_24h": {
+      "tag_id": "BLR5_DRUM_LVL",
+      "description": "Drum Water Level — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        49.5,
+        50.2,
+        49.9,
+        50.4,
+        50.1,
+        50.2,
+        50.0
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP1_TEMP_normal_24h": {
+      "tag_id": "COMP1_TEMP",
+      "description": "Bearing Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP1_DISCH_PRES_normal_24h": {
+      "tag_id": "COMP1_DISCH_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        8.7,
+        8.83,
+        8.61,
+        8.77,
+        8.72,
+        8.8,
+        8.57
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP1_LUBE_PRES_normal_24h": {
+      "tag_id": "COMP1_LUBE_PRES",
+      "description": "Lube Oil Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        3.2,
+        3.25,
+        3.17,
+        3.23,
+        3.21,
+        3.24,
+        3.15
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP2_DISCH_PRES_normal_24h": {
+      "tag_id": "COMP2_DISCH_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        8.7,
+        8.83,
+        8.61,
+        8.77,
+        8.72,
+        8.8,
+        8.57
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP2_LUBE_PRES_normal_24h": {
+      "tag_id": "COMP2_LUBE_PRES",
+      "description": "Lube Oil Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        3.2,
+        3.25,
+        3.17,
+        3.23,
+        3.21,
+        3.24,
+        3.15
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP3_VIB_normal_24h": {
+      "tag_id": "COMP3_VIB",
+      "description": "Outboard Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP3_TEMP_normal_24h": {
+      "tag_id": "COMP3_TEMP",
+      "description": "Bearing Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP3_DISCH_PRES_normal_24h": {
+      "tag_id": "COMP3_DISCH_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        8.7,
+        8.83,
+        8.61,
+        8.77,
+        8.72,
+        8.8,
+        8.57
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP3_LUBE_PRES_normal_24h": {
+      "tag_id": "COMP3_LUBE_PRES",
+      "description": "Lube Oil Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        3.2,
+        3.25,
+        3.17,
+        3.23,
+        3.21,
+        3.24,
+        3.15
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP4_VIB_normal_24h": {
+      "tag_id": "COMP4_VIB",
+      "description": "Outboard Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP4_TEMP_normal_24h": {
+      "tag_id": "COMP4_TEMP",
+      "description": "Bearing Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP4_DISCH_PRES_normal_24h": {
+      "tag_id": "COMP4_DISCH_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        8.7,
+        8.83,
+        8.61,
+        8.77,
+        8.72,
+        8.8,
+        8.57
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "COMP4_LUBE_PRES_normal_24h": {
+      "tag_id": "COMP4_LUBE_PRES",
+      "description": "Lube Oil Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        3.2,
+        3.25,
+        3.17,
+        3.23,
+        3.21,
+        3.24,
+        3.15
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP1_FLOW_normal_24h": {
+      "tag_id": "PMP1_FLOW",
+      "description": "Cooling Water Flow — Normal 24h",
+      "unit": "m³/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP1_PRES_normal_24h": {
+      "tag_id": "PMP1_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP1_MOTOR_TEMP_normal_24h": {
+      "tag_id": "PMP1_MOTOR_TEMP",
+      "description": "Motor Winding Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        68.2,
+        69.22,
+        67.52,
+        68.75,
+        68.34,
+        68.95,
+        67.18
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP1_VIB_normal_24h": {
+      "tag_id": "PMP1_VIB",
+      "description": "Pump Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP2_FLOW_normal_24h": {
+      "tag_id": "PMP2_FLOW",
+      "description": "Cooling Water Flow — Normal 24h",
+      "unit": "m³/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP2_PRES_normal_24h": {
+      "tag_id": "PMP2_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP2_MOTOR_TEMP_normal_24h": {
+      "tag_id": "PMP2_MOTOR_TEMP",
+      "description": "Motor Winding Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        68.2,
+        69.22,
+        67.52,
+        68.75,
+        68.34,
+        68.95,
+        67.18
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP2_VIB_normal_24h": {
+      "tag_id": "PMP2_VIB",
+      "description": "Pump Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP3_VIB_normal_24h": {
+      "tag_id": "PMP3_VIB",
+      "description": "Pump Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP4_FLOW_normal_24h": {
+      "tag_id": "PMP4_FLOW",
+      "description": "Feedwater Flow — Normal 24h",
+      "unit": "m³/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP4_PRES_normal_24h": {
+      "tag_id": "PMP4_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP4_MOTOR_TEMP_normal_24h": {
+      "tag_id": "PMP4_MOTOR_TEMP",
+      "description": "Motor Winding Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        68.2,
+        69.22,
+        67.52,
+        68.75,
+        68.34,
+        68.95,
+        67.18
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP4_VIB_normal_24h": {
+      "tag_id": "PMP4_VIB",
+      "description": "Pump Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP5_FLOW_normal_24h": {
+      "tag_id": "PMP5_FLOW",
+      "description": "Lube Oil Flow — Normal 24h",
+      "unit": "L/min",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        58.2,
+        59.07,
+        57.62,
+        58.67,
+        58.32,
+        58.84,
+        57.33
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP5_PRES_normal_24h": {
+      "tag_id": "PMP5_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP5_MOTOR_TEMP_normal_24h": {
+      "tag_id": "PMP5_MOTOR_TEMP",
+      "description": "Motor Winding Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        68.2,
+        69.22,
+        67.52,
+        68.75,
+        68.34,
+        68.95,
+        67.18
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP5_VIB_normal_24h": {
+      "tag_id": "PMP5_VIB",
+      "description": "Pump Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP6_FLOW_normal_24h": {
+      "tag_id": "PMP6_FLOW",
+      "description": "Condensate Flow — Normal 24h",
+      "unit": "m³/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP6_PRES_normal_24h": {
+      "tag_id": "PMP6_PRES",
+      "description": "Discharge Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP6_MOTOR_TEMP_normal_24h": {
+      "tag_id": "PMP6_MOTOR_TEMP",
+      "description": "Motor Winding Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        68.2,
+        69.22,
+        67.52,
+        68.75,
+        68.34,
+        68.95,
+        67.18
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "PMP6_VIB_normal_24h": {
+      "tag_id": "PMP6_VIB",
+      "description": "Pump Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.4,
+        1.42,
+        1.39,
+        1.41,
+        1.4,
+        1.42,
+        1.38
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB1_FUEL_FLOW_normal_24h": {
+      "tag_id": "TRB1_FUEL_FLOW",
+      "description": "Fuel Flow Rate — Normal 24h",
+      "unit": "kg/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB2_EGT_normal_24h": {
+      "tag_id": "TRB2_EGT",
+      "description": "Exhaust Gas Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        452.2,
+        458.98,
+        447.68,
+        455.82,
+        453.1,
+        457.17,
+        445.42
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB2_RPM_normal_24h": {
+      "tag_id": "TRB2_RPM",
+      "description": "Shaft Speed — Normal 24h",
+      "unit": "RPM",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        14210,
+        14423,
+        14067,
+        14323,
+        14238,
+        14366,
+        13996
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB2_VIB_normal_24h": {
+      "tag_id": "TRB2_VIB",
+      "description": "Bearing Vibration — Normal 24h",
+      "unit": "mm/s",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        1.8,
+        1.83,
+        1.78,
+        1.81,
+        1.8,
+        1.82,
+        1.77
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "TRB2_FUEL_FLOW_normal_24h": {
+      "tag_id": "TRB2_FUEL_FLOW",
+      "description": "Fuel Flow Rate — Normal 24h",
+      "unit": "kg/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR5_FLUE_TEMP_normal_24h": {
+      "tag_id": "BLR5_FLUE_TEMP",
+      "description": "Flue Gas Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR5_FEED_FLOW_normal_24h": {
+      "tag_id": "BLR5_FEED_FLOW",
+      "description": "Feedwater Flow — Normal 24h",
+      "unit": "t/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR6_STEAM_PRES_normal_24h": {
+      "tag_id": "BLR6_STEAM_PRES",
+      "description": "Main Steam Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR6_DRUM_LVL_normal_24h": {
+      "tag_id": "BLR6_DRUM_LVL",
+      "description": "Drum Water Level — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        50.1,
+        50.85,
+        49.6,
+        50.5,
+        50.2,
+        50.65,
+        49.35
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR6_FLUE_TEMP_normal_24h": {
+      "tag_id": "BLR6_FLUE_TEMP",
+      "description": "Flue Gas Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "BLR6_FEED_FLOW_normal_24h": {
+      "tag_id": "BLR6_FEED_FLOW",
+      "description": "Feedwater Flow — Normal 24h",
+      "unit": "t/h",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        312.5,
+        317.19,
+        309.38,
+        315.0,
+        313.12,
+        315.94,
+        307.81
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX1_INLET_TEMP_normal_24h": {
+      "tag_id": "HEX1_INLET_TEMP",
+      "description": "Hot Side Inlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX1_OUTLET_TEMP_normal_24h": {
+      "tag_id": "HEX1_OUTLET_TEMP",
+      "description": "Hot Side Outlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX1_DIFF_PRES_normal_24h": {
+      "tag_id": "HEX1_DIFF_PRES",
+      "description": "Differential Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX2_INLET_TEMP_normal_24h": {
+      "tag_id": "HEX2_INLET_TEMP",
+      "description": "Oil Inlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX2_OUTLET_TEMP_normal_24h": {
+      "tag_id": "HEX2_OUTLET_TEMP",
+      "description": "Oil Outlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX2_DIFF_PRES_normal_24h": {
+      "tag_id": "HEX2_DIFF_PRES",
+      "description": "Differential Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX3_INLET_TEMP_normal_24h": {
+      "tag_id": "HEX3_INLET_TEMP",
+      "description": "Air Inlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX3_OUTLET_TEMP_normal_24h": {
+      "tag_id": "HEX3_OUTLET_TEMP",
+      "description": "Air Outlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX3_DIFF_PRES_normal_24h": {
+      "tag_id": "HEX3_DIFF_PRES",
+      "description": "Differential Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX4_INLET_TEMP_normal_24h": {
+      "tag_id": "HEX4_INLET_TEMP",
+      "description": "Feed Inlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX4_OUTLET_TEMP_normal_24h": {
+      "tag_id": "HEX4_OUTLET_TEMP",
+      "description": "Feed Outlet Temperature — Normal 24h",
+      "unit": "°C",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        74.3,
+        75.41,
+        73.56,
+        74.89,
+        74.45,
+        75.12,
+        73.19
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "HEX4_DIFF_PRES_normal_24h": {
+      "tag_id": "HEX4_DIFF_PRES",
+      "description": "Differential Pressure — Normal 24h",
+      "unit": "bar",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        5.4,
+        5.48,
+        5.35,
+        5.44,
+        5.41,
+        5.46,
+        5.32
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "VLV10_POS_normal_24h": {
+      "tag_id": "VLV10_POS",
+      "description": "Valve Position — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        65.0,
+        65.97,
+        64.35,
+        65.52,
+        65.13,
+        65.71,
+        64.03
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "VLV11_POS_normal_24h": {
+      "tag_id": "VLV11_POS",
+      "description": "Valve Position — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        65.0,
+        65.97,
+        64.35,
+        65.52,
+        65.13,
+        65.71,
+        64.03
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "VLV12_POS_normal_24h": {
+      "tag_id": "VLV12_POS",
+      "description": "Valve Position — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        65.0,
+        65.97,
+        64.35,
+        65.52,
+        65.13,
+        65.71,
+        64.03
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "VLV13_POS_normal_24h": {
+      "tag_id": "VLV13_POS",
+      "description": "Valve Position — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        65.0,
+        65.97,
+        64.35,
+        65.52,
+        65.13,
+        65.71,
+        64.03
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "VLV14_POS_normal_24h": {
+      "tag_id": "VLV14_POS",
+      "description": "Valve Position — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        65.0,
+        65.97,
+        64.35,
+        65.52,
+        65.13,
+        65.71,
+        64.03
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    },
+    "VLV15_POS_normal_24h": {
+      "tag_id": "VLV15_POS",
+      "description": "Valve Position — Normal 24h",
+      "unit": "%",
+      "timestamps": [
+        "2026-06-08T00:00:00Z",
+        "2026-06-08T02:00:00Z",
+        "2026-06-08T04:00:00Z",
+        "2026-06-08T06:00:00Z",
+        "2026-06-08T08:00:00Z",
+        "2026-06-08T10:00:00Z",
+        "2026-06-08T12:00:00Z"
+      ],
+      "values": [
+        65.0,
+        65.97,
+        64.35,
+        65.52,
+        65.13,
+        65.71,
+        64.03
+      ],
+      "quality": [
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good",
+        "good"
+      ]
+    }
+  }
+}

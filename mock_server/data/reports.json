@@ -1,0 +1,50 @@
+{
+  "reports": [
+    {
+      "report_id": "RPT-SHIFT-20260607",
+      "title": "Shift B Handover Report — 2026-06-07",
+      "report_type": "shift_log",
+      "date": "2026-06-07",
+      "author": "Operator Ravi Das",
+      "asset_scope": ["UNIT-2", "COMP-001"],
+      "summary": "Compressor-1 experienced high vibration alarm at 21:44 followed by automatic trip at 21:47. Lube oil pressure was observed dropping from 2.8 bar to 1.4 bar approximately 9 minutes before the trip. Shift engineer notified. Minor oil weeping noted near outboard bearing casing during field inspection.",
+      "key_events": [
+        "21:38 — Lube oil pressure low warning on COMP-001",
+        "21:42 — Bearing temperature high warning on COMP-001",
+        "21:44 — Vibration high warning on COMP-001",
+        "21:47 — Vibration HI-HI trip — COMP-001 automatic shutdown",
+        "22:10 — Shift engineer inspected unit, noted oil weeping at outboard bearing",
+        "22:30 — Maintenance team notified for next shift"
+      ]
+    },
+    {
+      "report_id": "RPT-MAINT-20260605",
+      "title": "Weekly Maintenance Summary — Week 23, 2026",
+      "report_type": "maintenance_summary",
+      "date": "2026-06-05",
+      "author": "Engr. Suresh Patel",
+      "asset_scope": ["SITE-PLANTA"],
+      "summary": "Week 23 maintenance activities completed. COMP-001 lube oil filter replaced during planned outage on 2026-06-03. Minor oil weeping at COMP-001 outboard bearing casing noted and logged — scheduled for detailed inspection in Week 25. COMP-002 and PMP-003 running within normal parameters.",
+      "key_events": [
+        "2026-06-03 — COMP-001 lube oil filter replaced",
+        "2026-06-04 — COMP-001 returned to service",
+        "2026-06-05 — COMP-001 outboard bearing oil weeping logged (minor)"
+      ]
+    },
+    {
+      "report_id": "RPT-RCA-20251112",
+      "title": "RCA: Compressor-1 Bearing Failure — November 2025",
+      "report_type": "rca_report",
+      "date": "2025-11-12",
+      "author": "Engr. Rajesh Kumar",
+      "asset_scope": ["COMP-001"],
+      "summary": "Root cause determined as outboard bearing seizure resulting from lube oil pump degradation. The pump had accumulated 38,000 hours without overhaul, exceeding the OEM recommended interval of 30,000 hours. Bearing was replaced along with the lube oil pump. Corrective action: lube oil pump inspection schedule updated to 25,000-hour intervals.",
+      "key_events": [
+        "Lube oil pump discharge pressure trending downward over 3 weeks prior to failure",
+        "Bearing temperature exceeded warning limit 4 times in final week",
+        "Final trip caused by bearing seizure at 2025-11-12T14:33:00Z",
+        "36-hour forced outage for bearing and lube pump replacement"
+      ]
+    }
+  ]
+}

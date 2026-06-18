@@ -1,0 +1,108 @@
+{
+  "tokens": {
+    "mock-token-engineer": {
+      "user_id": "USR-001",
+      "user_name": "Rajesh Kumar",
+      "role": "Engineer",
+      "site_id": "SITE-PLANTA",
+      "authorized_units": ["UNIT-1", "UNIT-2", "UNIT-3"],
+      "authorized_asset_types": ["*"],
+      "permissions": {
+        "can_view_alarms": true,
+        "can_view_trends": true,
+        "can_view_documents": true,
+        "can_view_reports": true,
+        "can_create_work_orders": true
+      },
+      "session_id": "sess-eng-001",
+      "session_expires_at": "2026-12-31T23:59:59Z"
+    },
+    "mock-token-operator": {
+      "user_id": "USR-002",
+      "user_name": "Priya Sharma",
+      "role": "Operator",
+      "site_id": "SITE-PLANTA",
+      "authorized_units": ["UNIT-2"],
+      "authorized_asset_types": ["Compressor", "Valve"],
+      "permissions": {
+        "can_view_alarms": true,
+        "can_view_trends": true,
+        "can_view_documents": false,
+        "can_view_reports": false,
+        "can_create_work_orders": false
+      },
+      "session_id": "sess-op-002",
+      "session_expires_at": "2026-12-31T23:59:59Z"
+    },
+    "mock-token-manager": {
+      "user_id": "USR-003",
+      "user_name": "Anil Mehta",
+      "role": "Manager",
+      "site_id": "SITE-PLANTA",
+      "authorized_units": ["UNIT-1", "UNIT-2", "UNIT-3"],
+      "authorized_asset_types": ["*"],
+      "permissions": {
+        "can_view_alarms": true,
+        "can_view_trends": true,
+        "can_view_documents": true,
+        "can_view_reports": true,
+        "can_create_work_orders": false
+      },
+      "session_id": "sess-mgr-003",
+      "session_expires_at": "2026-12-31T23:59:59Z"
+    },
+    "mock-token-external": {
+      "user_id": "USR-004",
+      "user_name": "External Auditor",
+      "role": "Customer",
+      "site_id": "SITE-PLANTA",
+      "authorized_units": [],
+      "authorized_asset_types": [],
+      "permissions": {
+        "can_view_alarms": false,
+        "can_view_trends": false,
+        "can_view_documents": false,
+        "can_view_reports": true,
+        "can_create_work_orders": false
+      },
+      "session_id": "sess-ext-004",
+      "session_expires_at": "2026-12-31T23:59:59Z"
+    }
+  },
+  "conversations": {
+    "conv-456": {
+      "conversation_id": "conv-456",
+      "session_id": "sess-eng-001",
+      "active_asset_id": "COMP-001",
+      "last_intent": "DIAGNOSTIC_RCA",
+      "turn_count": 3,
+      "last_message_at": "2026-06-07T21:58:00Z",
+      "recent_messages": [
+        {
+          "role": "user",
+          "content": "Why did Compressor-1 trip yesterday?",
+          "timestamp": "2026-06-07T21:55:00Z"
+        },
+        {
+          "role": "assistant",
+          "content": "Compressor-1 tripped at 21:47 due to high-high vibration (9.4 mm/s exceeding the 7.5 mm/s trip limit). The event was preceded by a lube oil pressure drop and bearing temperature rise.",
+          "timestamp": "2026-06-07T21:55:08Z"
+        },
+        {
+          "role": "user",
+          "content": "Show vibration trend too",
+          "timestamp": "2026-06-07T21:58:00Z"
+        }
+      ]
+    },
+    "conv-789": {
+      "conversation_id": "conv-789",
+      "session_id": "sess-eng-001",
+      "active_asset_id": null,
+      "last_intent": null,
+      "turn_count": 0,
+      "last_message_at": null,
+      "recent_messages": []
+    }
+  }
+}

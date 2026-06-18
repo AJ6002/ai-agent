@@ -1,0 +1,479 @@
+{
+  "sites": [
+    {
+      "site_id": "SITE-PLANTA",
+      "site_name": "Plant Alpha",
+      "location": "Mumbai, India"
+    }
+  ],
+  "units": [
+    { "unit_id": "UNIT-1", "unit_name": "Gas Turbine Unit 1", "site_id": "SITE-PLANTA" },
+    { "unit_id": "UNIT-2", "unit_name": "Compressor Train Unit 2", "site_id": "SITE-PLANTA" },
+    { "unit_id": "UNIT-3", "unit_name": "Steam & Heat Recovery Unit 3", "site_id": "SITE-PLANTA" },
+    { "unit_id": "UNIT-4", "unit_name": "Water Treatment Unit 4", "site_id": "SITE-PLANTA" }
+  ],
+  "assets": [
+    {
+      "asset_id": "COMP-001", "asset_name": "Compressor-1", "asset_type": "Compressor",
+      "aliases": ["Comp-1", "C-1", "COMP001", "compressor 1", "compressor-1"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "UNIT-2",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Line 1",
+      "commissioned_date": "2019-04-15", "manufacturer": "Atlas Copco", "model": "ZH 10000+",
+      "tags": [
+        { "tag_id": "COMP1_VIB",       "description": "Outboard Bearing Vibration", "unit": "mm/s" },
+        { "tag_id": "COMP1_TEMP",      "description": "Bearing Temperature",        "unit": "°C"   },
+        { "tag_id": "COMP1_DISCH_PRES","description": "Discharge Pressure",         "unit": "bar"  },
+        { "tag_id": "COMP1_LUBE_PRES", "description": "Lube Oil Pressure",          "unit": "bar"  }
+      ],
+      "metadata": { "last_maintenance": "2026-05-20", "next_scheduled_maintenance": "2026-07-15", "operating_hours": 42350 }
+    },
+    {
+      "asset_id": "COMP-002", "asset_name": "Compressor-2", "asset_type": "Compressor",
+      "aliases": ["Comp-2", "C-2", "COMP002", "compressor 2", "compressor-2"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "UNIT-2",
+      "status": "standby", "criticality": "high",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Line 2",
+      "commissioned_date": "2019-04-15", "manufacturer": "Atlas Copco", "model": "ZH 10000+",
+      "tags": [
+        { "tag_id": "COMP2_VIB",       "description": "Outboard Bearing Vibration", "unit": "mm/s" },
+        { "tag_id": "COMP2_TEMP",      "description": "Bearing Temperature",        "unit": "°C"   },
+        { "tag_id": "COMP2_DISCH_PRES","description": "Discharge Pressure",         "unit": "bar"  },
+        { "tag_id": "COMP2_LUBE_PRES", "description": "Lube Oil Pressure",          "unit": "bar"  }
+      ],
+      "metadata": { "last_maintenance": "2026-04-10", "next_scheduled_maintenance": "2026-08-10", "operating_hours": 38200 }
+    },
+    {
+      "asset_id": "COMP-003", "asset_name": "Compressor-3", "asset_type": "Compressor",
+      "aliases": ["Comp-3", "C-3", "COMP003", "compressor 3", "compressor-3"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "UNIT-2",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Line 3",
+      "commissioned_date": "2021-06-01", "manufacturer": "Atlas Copco", "model": "ZH 10000+",
+      "tags": [
+        { "tag_id": "COMP3_VIB",       "description": "Outboard Bearing Vibration", "unit": "mm/s" },
+        { "tag_id": "COMP3_TEMP",      "description": "Bearing Temperature",        "unit": "°C"   },
+        { "tag_id": "COMP3_DISCH_PRES","description": "Discharge Pressure",         "unit": "bar"  },
+        { "tag_id": "COMP3_LUBE_PRES", "description": "Lube Oil Pressure",          "unit": "bar"  }
+      ],
+      "metadata": { "last_maintenance": "2026-03-01", "next_scheduled_maintenance": "2026-09-01", "operating_hours": 22100 }
+    },
+    {
+      "asset_id": "COMP-004", "asset_name": "Compressor-4", "asset_type": "Compressor",
+      "aliases": ["Comp-4", "C-4", "COMP004", "compressor 4", "compressor-4"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "UNIT-2",
+      "status": "maintenance", "criticality": "high",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Line 4",
+      "commissioned_date": "2022-01-10", "manufacturer": "Atlas Copco", "model": "ZH 6000",
+      "tags": [
+        { "tag_id": "COMP4_VIB",       "description": "Outboard Bearing Vibration", "unit": "mm/s" },
+        { "tag_id": "COMP4_TEMP",      "description": "Bearing Temperature",        "unit": "°C"   },
+        { "tag_id": "COMP4_DISCH_PRES","description": "Discharge Pressure",         "unit": "bar"  },
+        { "tag_id": "COMP4_LUBE_PRES", "description": "Lube Oil Pressure",          "unit": "bar"  }
+      ],
+      "metadata": { "last_maintenance": "2026-06-10", "next_scheduled_maintenance": "2026-12-10", "operating_hours": 14500 }
+    },
+    {
+      "asset_id": "PMP-001", "asset_name": "Cooling Water Pump-1", "asset_type": "Pump",
+      "aliases": ["Pump-1", "CWP-1", "CWP1", "pump 1", "cooling pump 1"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-1", "parent_asset_id": "UNIT-1",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Gas Turbine Unit 1 / Cooling Circuit A",
+      "commissioned_date": "2018-09-01", "manufacturer": "Grundfos", "model": "NK 125-200",
+      "tags": [
+        { "tag_id": "PMP1_FLOW",       "description": "Cooling Water Flow",          "unit": "m³/h" },
+        { "tag_id": "PMP1_PRES",       "description": "Discharge Pressure",          "unit": "bar"  },
+        { "tag_id": "PMP1_MOTOR_TEMP", "description": "Motor Winding Temperature",   "unit": "°C"   },
+        { "tag_id": "PMP1_VIB",        "description": "Pump Bearing Vibration",      "unit": "mm/s" }
+      ],
+      "metadata": { "last_maintenance": "2026-02-10", "next_scheduled_maintenance": "2026-08-10", "operating_hours": 33200 }
+    },
+    {
+      "asset_id": "PMP-002", "asset_name": "Cooling Water Pump-2", "asset_type": "Pump",
+      "aliases": ["Pump-2", "CWP-2", "CWP2", "pump 2", "cooling pump 2"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-1", "parent_asset_id": "UNIT-1",
+      "status": "standby", "criticality": "medium",
+      "location": "Plant Alpha / Gas Turbine Unit 1 / Cooling Circuit B",
+      "commissioned_date": "2018-09-01", "manufacturer": "Grundfos", "model": "NK 125-200",
+      "tags": [
+        { "tag_id": "PMP2_FLOW",       "description": "Cooling Water Flow",          "unit": "m³/h" },
+        { "tag_id": "PMP2_PRES",       "description": "Discharge Pressure",          "unit": "bar"  },
+        { "tag_id": "PMP2_MOTOR_TEMP", "description": "Motor Winding Temperature",   "unit": "°C"   },
+        { "tag_id": "PMP2_VIB",        "description": "Pump Bearing Vibration",      "unit": "mm/s" }
+      ],
+      "metadata": { "last_maintenance": "2026-01-20", "next_scheduled_maintenance": "2026-07-20", "operating_hours": 28500 }
+    },
+    {
+      "asset_id": "PMP-003", "asset_name": "Cooling Water Pump-3", "asset_type": "Pump",
+      "aliases": ["Pump-3", "CWP-3", "CWP3", "pump 3", "cooling pump 3"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-1", "parent_asset_id": "UNIT-1",
+      "status": "running", "criticality": "medium",
+      "location": "Plant Alpha / Gas Turbine Unit 1 / Cooling Circuit",
+      "commissioned_date": "2018-09-01", "manufacturer": "Grundfos", "model": "NK 125-200",
+      "tags": [
+        { "tag_id": "PMP3_FLOW",       "description": "Cooling Water Flow",          "unit": "m³/h" },
+        { "tag_id": "PMP3_PRES",       "description": "Discharge Pressure",          "unit": "bar"  },
+        { "tag_id": "PMP3_MOTOR_TEMP", "description": "Motor Winding Temperature",   "unit": "°C"   },
+        { "tag_id": "PMP3_VIB",        "description": "Pump Bearing Vibration",      "unit": "mm/s" }
+      ],
+      "metadata": { "last_maintenance": "2026-03-15", "next_scheduled_maintenance": "2026-09-15", "operating_hours": 31500 }
+    },
+    {
+      "asset_id": "PMP-004", "asset_name": "Feedwater Pump-4", "asset_type": "Pump",
+      "aliases": ["FWP-4", "Feedwater-4", "pump 4"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-3", "parent_asset_id": "UNIT-3",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Steam Unit 3 / Feedwater Circuit",
+      "commissioned_date": "2020-11-05", "manufacturer": "KSB", "model": "Multitec",
+      "tags": [
+        { "tag_id": "PMP4_FLOW",       "description": "Feedwater Flow",              "unit": "m³/h" },
+        { "tag_id": "PMP4_PRES",       "description": "Discharge Pressure",          "unit": "bar"  },
+        { "tag_id": "PMP4_MOTOR_TEMP", "description": "Motor Winding Temperature",   "unit": "°C"   },
+        { "tag_id": "PMP4_VIB",        "description": "Pump Bearing Vibration",      "unit": "mm/s" }
+      ],
+      "metadata": { "last_maintenance": "2026-04-01", "next_scheduled_maintenance": "2026-10-01", "operating_hours": 19800 }
+    },
+    {
+      "asset_id": "PMP-005", "asset_name": "Lube Oil Pump-5", "asset_type": "Pump",
+      "aliases": ["LOP-5", "Lube Pump 5", "pump 5"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "UNIT-2",
+      "status": "running", "criticality": "critical",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Lube Skid",
+      "commissioned_date": "2019-04-15", "manufacturer": "Roper Technologies", "model": "Viking 4724",
+      "tags": [
+        { "tag_id": "PMP5_FLOW",       "description": "Lube Oil Flow",               "unit": "L/min"},
+        { "tag_id": "PMP5_PRES",       "description": "Discharge Pressure",          "unit": "bar"  },
+        { "tag_id": "PMP5_MOTOR_TEMP", "description": "Motor Winding Temperature",   "unit": "°C"   },
+        { "tag_id": "PMP5_VIB",        "description": "Pump Bearing Vibration",      "unit": "mm/s" }
+      ],
+      "metadata": { "last_maintenance": "2026-05-01", "next_scheduled_maintenance": "2026-11-01", "operating_hours": 41200 }
+    },
+    {
+      "asset_id": "PMP-006", "asset_name": "Condensate Pump-6", "asset_type": "Pump",
+      "aliases": ["CondPump-6", "condensate 6", "pump 6"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-4", "parent_asset_id": "UNIT-4",
+      "status": "running", "criticality": "medium",
+      "location": "Plant Alpha / Water Treatment Unit 4 / Condensate Return",
+      "commissioned_date": "2021-03-20", "manufacturer": "Grundfos", "model": "CM 25-5",
+      "tags": [
+        { "tag_id": "PMP6_FLOW",       "description": "Condensate Flow",             "unit": "m³/h" },
+        { "tag_id": "PMP6_PRES",       "description": "Discharge Pressure",          "unit": "bar"  },
+        { "tag_id": "PMP6_MOTOR_TEMP", "description": "Motor Winding Temperature",   "unit": "°C"   },
+        { "tag_id": "PMP6_VIB",        "description": "Pump Bearing Vibration",      "unit": "mm/s" }
+      ],
+      "metadata": { "last_maintenance": "2026-02-28", "next_scheduled_maintenance": "2026-08-28", "operating_hours": 16300 }
+    },
+    {
+      "asset_id": "TRB-001", "asset_name": "Gas Turbine-1", "asset_type": "Gas Turbine",
+      "aliases": ["GT-1", "Turbine-1", "Gas Turbine 1"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-1", "parent_asset_id": "UNIT-1",
+      "status": "running", "criticality": "critical",
+      "location": "Plant Alpha / Gas Turbine Unit 1",
+      "commissioned_date": "2018-06-10", "manufacturer": "GE Power", "model": "LM6000",
+      "tags": [
+        { "tag_id": "TRB1_EGT", "description": "Exhaust Gas Temperature", "unit": "°C"   },
+        { "tag_id": "TRB1_RPM", "description": "Shaft Speed",             "unit": "RPM"  },
+        { "tag_id": "TRB1_VIB", "description": "Bearing Vibration",       "unit": "mm/s" },
+        { "tag_id": "TRB1_FUEL_FLOW", "description": "Fuel Flow Rate",    "unit": "kg/h" }
+      ],
+      "metadata": { "last_maintenance": "2026-01-20", "next_scheduled_maintenance": "2026-07-20", "operating_hours": 55800 }
+    },
+    {
+      "asset_id": "TRB-002", "asset_name": "Gas Turbine-2", "asset_type": "Gas Turbine",
+      "aliases": ["GT-2", "Turbine-2", "Gas Turbine 2"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-1", "parent_asset_id": "UNIT-1",
+      "status": "running", "criticality": "critical",
+      "location": "Plant Alpha / Gas Turbine Unit 1 / Train 2",
+      "commissioned_date": "2020-03-15", "manufacturer": "GE Power", "model": "LM6000",
+      "tags": [
+        { "tag_id": "TRB2_EGT", "description": "Exhaust Gas Temperature", "unit": "°C"   },
+        { "tag_id": "TRB2_RPM", "description": "Shaft Speed",             "unit": "RPM"  },
+        { "tag_id": "TRB2_VIB", "description": "Bearing Vibration",       "unit": "mm/s" },
+        { "tag_id": "TRB2_FUEL_FLOW", "description": "Fuel Flow Rate",    "unit": "kg/h" }
+      ],
+      "metadata": { "last_maintenance": "2026-03-10", "next_scheduled_maintenance": "2026-09-10", "operating_hours": 36200 }
+    },
+    {
+      "asset_id": "BLR-005", "asset_name": "Boiler-5", "asset_type": "Boiler",
+      "aliases": ["Boiler 5", "BLR5"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-3", "parent_asset_id": "UNIT-3",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Steam & Heat Recovery Unit 3 / Train A",
+      "commissioned_date": "2020-11-05", "manufacturer": "Thermax", "model": "SF-80",
+      "tags": [
+        { "tag_id": "BLR5_STEAM_PRES", "description": "Main Steam Pressure",  "unit": "bar" },
+        { "tag_id": "BLR5_DRUM_LVL",   "description": "Drum Water Level",     "unit": "%"   },
+        { "tag_id": "BLR5_FLUE_TEMP",  "description": "Flue Gas Temperature", "unit": "°C"  },
+        { "tag_id": "BLR5_FEED_FLOW",  "description": "Feedwater Flow",       "unit": "t/h" }
+      ],
+      "metadata": { "last_maintenance": "2026-02-28", "next_scheduled_maintenance": "2026-08-28", "operating_hours": 21400 }
+    },
+    {
+      "asset_id": "BLR-006", "asset_name": "Boiler-6", "asset_type": "Boiler",
+      "aliases": ["Boiler 6", "BLR6"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-3", "parent_asset_id": "UNIT-3",
+      "status": "standby", "criticality": "high",
+      "location": "Plant Alpha / Steam & Heat Recovery Unit 3 / Train B",
+      "commissioned_date": "2021-06-20", "manufacturer": "Thermax", "model": "SF-80",
+      "tags": [
+        { "tag_id": "BLR6_STEAM_PRES", "description": "Main Steam Pressure",  "unit": "bar" },
+        { "tag_id": "BLR6_DRUM_LVL",   "description": "Drum Water Level",     "unit": "%"   },
+        { "tag_id": "BLR6_FLUE_TEMP",  "description": "Flue Gas Temperature", "unit": "°C"  },
+        { "tag_id": "BLR6_FEED_FLOW",  "description": "Feedwater Flow",       "unit": "t/h" }
+      ],
+      "metadata": { "last_maintenance": "2026-05-15", "next_scheduled_maintenance": "2026-11-15", "operating_hours": 12600 }
+    },
+    {
+      "asset_id": "HEX-001", "asset_name": "Heat Exchanger-1 (Condenser)", "asset_type": "Heat Exchanger",
+      "aliases": ["HEX1", "Condenser-1", "hex 1"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-3", "parent_asset_id": "UNIT-3",
+      "status": "running", "criticality": "medium",
+      "location": "Plant Alpha / Steam Unit 3 / Condenser Bay",
+      "commissioned_date": "2020-11-05", "manufacturer": "Alfa Laval", "model": "T20-MFG",
+      "tags": [
+        { "tag_id": "HEX1_INLET_TEMP",  "description": "Hot Side Inlet Temperature",  "unit": "°C"  },
+        { "tag_id": "HEX1_OUTLET_TEMP", "description": "Hot Side Outlet Temperature", "unit": "°C"  },
+        { "tag_id": "HEX1_DIFF_PRES",   "description": "Differential Pressure",       "unit": "bar" }
+      ],
+      "metadata": { "last_maintenance": "2026-01-10", "next_scheduled_maintenance": "2026-07-10", "operating_hours": 20100 }
+    },
+    {
+      "asset_id": "HEX-002", "asset_name": "Heat Exchanger-2 (Lube Cooler)", "asset_type": "Heat Exchanger",
+      "aliases": ["HEX2", "Lube Cooler", "hex 2"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "UNIT-2",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Lube Skid",
+      "commissioned_date": "2019-04-15", "manufacturer": "Alfa Laval", "model": "T5-MFG",
+      "tags": [
+        { "tag_id": "HEX2_INLET_TEMP",  "description": "Oil Inlet Temperature",        "unit": "°C"  },
+        { "tag_id": "HEX2_OUTLET_TEMP", "description": "Oil Outlet Temperature",       "unit": "°C"  },
+        { "tag_id": "HEX2_DIFF_PRES",   "description": "Differential Pressure",        "unit": "bar" }
+      ],
+      "metadata": { "last_maintenance": "2026-05-20", "next_scheduled_maintenance": "2026-11-20", "operating_hours": 41800 }
+    },
+    {
+      "asset_id": "HEX-003", "asset_name": "Heat Exchanger-3 (Air Cooler)", "asset_type": "Heat Exchanger",
+      "aliases": ["HEX3", "Air Cooler", "hex 3"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-1", "parent_asset_id": "UNIT-1",
+      "status": "running", "criticality": "medium",
+      "location": "Plant Alpha / Gas Turbine Unit 1 / Inlet Air Cooling",
+      "commissioned_date": "2018-06-10", "manufacturer": "Alfa Laval", "model": "CC25",
+      "tags": [
+        { "tag_id": "HEX3_INLET_TEMP",  "description": "Air Inlet Temperature",        "unit": "°C"  },
+        { "tag_id": "HEX3_OUTLET_TEMP", "description": "Air Outlet Temperature",       "unit": "°C"  },
+        { "tag_id": "HEX3_DIFF_PRES",   "description": "Differential Pressure",        "unit": "bar" }
+      ],
+      "metadata": { "last_maintenance": "2026-03-05", "next_scheduled_maintenance": "2026-09-05", "operating_hours": 52100 }
+    },
+    {
+      "asset_id": "HEX-004", "asset_name": "Heat Exchanger-4 (Feed Preheater)", "asset_type": "Heat Exchanger",
+      "aliases": ["HEX4", "Preheater", "hex 4"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-4", "parent_asset_id": "UNIT-4",
+      "status": "running", "criticality": "medium",
+      "location": "Plant Alpha / Water Treatment Unit 4 / Feed Preheater",
+      "commissioned_date": "2021-03-20", "manufacturer": "Alfa Laval", "model": "T10-MFG",
+      "tags": [
+        { "tag_id": "HEX4_INLET_TEMP",  "description": "Feed Inlet Temperature",       "unit": "°C"  },
+        { "tag_id": "HEX4_OUTLET_TEMP", "description": "Feed Outlet Temperature",      "unit": "°C"  },
+        { "tag_id": "HEX4_DIFF_PRES",   "description": "Differential Pressure",        "unit": "bar" }
+      ],
+      "metadata": { "last_maintenance": "2026-04-12", "next_scheduled_maintenance": "2026-10-12", "operating_hours": 14900 }
+    },
+    {
+      "asset_id": "VLV-010", "asset_name": "Relief Valve RV-10", "asset_type": "Valve",
+      "aliases": ["RV-10", "RV10", "relief valve 10"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "COMP-001",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Line 1 Safety",
+      "commissioned_date": "2019-04-15", "manufacturer": "Emerson", "model": "Anderson Greenwood",
+      "tags": [{ "tag_id": "VLV10_POS", "description": "Valve Position", "unit": "%" }],
+      "metadata": { "last_maintenance": "2026-04-20", "next_scheduled_maintenance": "2026-10-20", "operating_hours": 42350 }
+    },
+    {
+      "asset_id": "VLV-011", "asset_name": "Isolation Valve IV-11", "asset_type": "Valve",
+      "aliases": ["IV-11", "IV11", "isolation valve 11"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "COMP-002",
+      "status": "running", "criticality": "medium",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Line 2 Isolation",
+      "commissioned_date": "2019-04-15", "manufacturer": "Emerson", "model": "Fisher 8590",
+      "tags": [{ "tag_id": "VLV11_POS", "description": "Valve Position", "unit": "%" }],
+      "metadata": { "last_maintenance": "2026-03-22", "next_scheduled_maintenance": "2026-09-22", "operating_hours": 38200 }
+    },
+    {
+      "asset_id": "VLV-012", "asset_name": "Control Valve CV-12", "asset_type": "Valve",
+      "aliases": ["CV-12", "CV12", "control valve 12"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-3", "parent_asset_id": "BLR-005",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Steam Unit 3 / Steam Control",
+      "commissioned_date": "2020-11-05", "manufacturer": "Flowserve", "model": "Valtek MaxFlo",
+      "tags": [{ "tag_id": "VLV12_POS", "description": "Valve Position", "unit": "%" }],
+      "metadata": { "last_maintenance": "2026-02-10", "next_scheduled_maintenance": "2026-08-10", "operating_hours": 21400 }
+    },
+    {
+      "asset_id": "VLV-013", "asset_name": "Safety Valve SV-13", "asset_type": "Valve",
+      "aliases": ["SV-13", "SV13", "safety valve 13"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-1", "parent_asset_id": "TRB-001",
+      "status": "running", "criticality": "critical",
+      "location": "Plant Alpha / Gas Turbine Unit 1 / Fuel Safety System",
+      "commissioned_date": "2018-06-10", "manufacturer": "Emerson", "model": "Anderson Greenwood 81P",
+      "tags": [{ "tag_id": "VLV13_POS", "description": "Valve Position", "unit": "%" }],
+      "metadata": { "last_maintenance": "2026-01-15", "next_scheduled_maintenance": "2026-07-15", "operating_hours": 55800 }
+    },
+    {
+      "asset_id": "VLV-014", "asset_name": "Butterfly Valve BV-14", "asset_type": "Valve",
+      "aliases": ["BV-14", "BV14", "butterfly valve 14"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-4", "parent_asset_id": "UNIT-4",
+      "status": "running", "criticality": "low",
+      "location": "Plant Alpha / Water Treatment Unit 4 / Inlet Isolation",
+      "commissioned_date": "2021-03-20", "manufacturer": "CIRCOR", "model": "Leslie 8740",
+      "tags": [{ "tag_id": "VLV14_POS", "description": "Valve Position", "unit": "%" }],
+      "metadata": { "last_maintenance": "2026-04-20", "next_scheduled_maintenance": "2026-10-20", "operating_hours": 16300 }
+    },
+    {
+      "asset_id": "VLV-015", "asset_name": "Check Valve CV-15", "asset_type": "Valve",
+      "aliases": ["NRV-15", "NRV15", "check valve 15"],
+      "site_id": "SITE-PLANTA", "unit_id": "UNIT-2", "parent_asset_id": "PMP-005",
+      "status": "running", "criticality": "high",
+      "location": "Plant Alpha / Compressor Train Unit 2 / Lube Pump Outlet",
+      "commissioned_date": "2019-04-15", "manufacturer": "CIRCOR", "model": "Crane Check",
+      "tags": [{ "tag_id": "VLV15_POS", "description": "Valve Position", "unit": "%" }],
+      "metadata": { "last_maintenance": "2026-05-01", "next_scheduled_maintenance": "2026-11-01", "operating_hours": 41200 }
+    }
+  ],
+  "hierarchies": {
+    "COMP-001": {
+      "parent": { "asset_id": "UNIT-2", "asset_name": "Compressor Train Unit 2", "asset_type": "Unit" },
+      "children": [
+        { "asset_id": "VLV-010", "asset_name": "Relief Valve RV-10", "asset_type": "Valve" },
+        { "asset_id": "HEX-002", "asset_name": "Heat Exchanger-2 (Lube Cooler)", "asset_type": "Heat Exchanger" }
+      ],
+      "siblings": [
+        { "asset_id": "COMP-002", "asset_name": "Compressor-2", "asset_type": "Compressor" },
+        { "asset_id": "COMP-003", "asset_name": "Compressor-3", "asset_type": "Compressor" },
+        { "asset_id": "COMP-004", "asset_name": "Compressor-4", "asset_type": "Compressor" }
+      ]
+    },
+    "COMP-002": {
+      "parent": { "asset_id": "UNIT-2", "asset_name": "Compressor Train Unit 2", "asset_type": "Unit" },
+      "children": [{ "asset_id": "VLV-011", "asset_name": "Isolation Valve IV-11", "asset_type": "Valve" }],
+      "siblings": [
+        { "asset_id": "COMP-001", "asset_name": "Compressor-1", "asset_type": "Compressor" },
+        { "asset_id": "COMP-003", "asset_name": "Compressor-3", "asset_type": "Compressor" },
+        { "asset_id": "COMP-004", "asset_name": "Compressor-4", "asset_type": "Compressor" }
+      ]
+    },
+    "COMP-003": {
+      "parent": { "asset_id": "UNIT-2", "asset_name": "Compressor Train Unit 2", "asset_type": "Unit" },
+      "children": [],
+      "siblings": [
+        { "asset_id": "COMP-001", "asset_name": "Compressor-1", "asset_type": "Compressor" },
+        { "asset_id": "COMP-002", "asset_name": "Compressor-2", "asset_type": "Compressor" },
+        { "asset_id": "COMP-004", "asset_name": "Compressor-4", "asset_type": "Compressor" }
+      ]
+    },
+    "COMP-004": {
+      "parent": { "asset_id": "UNIT-2", "asset_name": "Compressor Train Unit 2", "asset_type": "Unit" },
+      "children": [],
+      "siblings": [
+        { "asset_id": "COMP-001", "asset_name": "Compressor-1", "asset_type": "Compressor" },
+        { "asset_id": "COMP-002", "asset_name": "Compressor-2", "asset_type": "Compressor" },
+        { "asset_id": "COMP-003", "asset_name": "Compressor-3", "asset_type": "Compressor" }
+      ]
+    },
+    "PMP-003": {
+      "parent": { "asset_id": "UNIT-1", "asset_name": "Gas Turbine Unit 1", "asset_type": "Unit" },
+      "children": [],
+      "siblings": [
+        { "asset_id": "PMP-001", "asset_name": "Cooling Water Pump-1", "asset_type": "Pump" },
+        { "asset_id": "PMP-002", "asset_name": "Cooling Water Pump-2", "asset_type": "Pump" },
+        { "asset_id": "TRB-001", "asset_name": "Gas Turbine-1", "asset_type": "Gas Turbine" }
+      ]
+    },
+    "TRB-001": {
+      "parent": { "asset_id": "UNIT-1", "asset_name": "Gas Turbine Unit 1", "asset_type": "Unit" },
+      "children": [{ "asset_id": "VLV-013", "asset_name": "Safety Valve SV-13", "asset_type": "Valve" }],
+      "siblings": [
+        { "asset_id": "TRB-002", "asset_name": "Gas Turbine-2", "asset_type": "Gas Turbine" },
+        { "asset_id": "HEX-003", "asset_name": "Heat Exchanger-3 (Air Cooler)", "asset_type": "Heat Exchanger" }
+      ]
+    },
+    "TRB-002": {
+      "parent": { "asset_id": "UNIT-1", "asset_name": "Gas Turbine Unit 1", "asset_type": "Unit" },
+      "children": [],
+      "siblings": [
+        { "asset_id": "TRB-001", "asset_name": "Gas Turbine-1", "asset_type": "Gas Turbine" },
+        { "asset_id": "HEX-003", "asset_name": "Heat Exchanger-3 (Air Cooler)", "asset_type": "Heat Exchanger" }
+      ]
+    }
+  },
+  "related": {
+    "COMP-001": [
+      { "related_asset_id": "PMP-003", "related_asset_name": "Cooling Water Pump-3", "relation_type": "cooling_supply", "direction": "upstream" },
+      { "related_asset_id": "PMP-005", "related_asset_name": "Lube Oil Pump-5", "relation_type": "lubrication_supply", "direction": "upstream" },
+      { "related_asset_id": "HEX-002", "related_asset_name": "Heat Exchanger-2 (Lube Cooler)", "relation_type": "lube_oil_cooling", "direction": "downstream" },
+      { "related_asset_id": "VLV-010", "related_asset_name": "Relief Valve RV-10", "relation_type": "safety_system", "direction": "downstream" }
+    ],
+    "COMP-002": [
+      { "related_asset_id": "PMP-003", "related_asset_name": "Cooling Water Pump-3", "relation_type": "cooling_supply", "direction": "upstream" },
+      { "related_asset_id": "PMP-005", "related_asset_name": "Lube Oil Pump-5", "relation_type": "lubrication_supply", "direction": "upstream" },
+      { "related_asset_id": "VLV-011", "related_asset_name": "Isolation Valve IV-11", "relation_type": "isolation", "direction": "downstream" }
+    ],
+    "COMP-003": [
+      { "related_asset_id": "PMP-005", "related_asset_name": "Lube Oil Pump-5", "relation_type": "lubrication_supply", "direction": "upstream" },
+      { "related_asset_id": "PMP-001", "related_asset_name": "Cooling Water Pump-1", "relation_type": "cooling_supply", "direction": "upstream" }
+    ],
+    "COMP-004": [
+      { "related_asset_id": "PMP-005", "related_asset_name": "Lube Oil Pump-5", "relation_type": "lubrication_supply", "direction": "upstream" },
+      { "related_asset_id": "PMP-002", "related_asset_name": "Cooling Water Pump-2", "relation_type": "cooling_supply", "direction": "upstream" }
+    ],
+    "PMP-003": [
+      { "related_asset_id": "COMP-001", "related_asset_name": "Compressor-1", "relation_type": "cooling_supply", "direction": "downstream" },
+      { "related_asset_id": "COMP-002", "related_asset_name": "Compressor-2", "relation_type": "cooling_supply", "direction": "downstream" }
+    ],
+    "PMP-005": [
+      { "related_asset_id": "COMP-001", "related_asset_name": "Compressor-1", "relation_type": "lubrication_supply", "direction": "downstream" },
+      { "related_asset_id": "COMP-002", "related_asset_name": "Compressor-2", "relation_type": "lubrication_supply", "direction": "downstream" },
+      { "related_asset_id": "COMP-003", "related_asset_name": "Compressor-3", "relation_type": "lubrication_supply", "direction": "downstream" },
+      { "related_asset_id": "COMP-004", "related_asset_name": "Compressor-4", "relation_type": "lubrication_supply", "direction": "downstream" }
+    ],
+    "TRB-001": [
+      { "related_asset_id": "PMP-001", "related_asset_name": "Cooling Water Pump-1", "relation_type": "cooling_supply", "direction": "upstream" },
+      { "related_asset_id": "HEX-003", "related_asset_name": "Heat Exchanger-3 (Air Cooler)", "relation_type": "inlet_air_cooling", "direction": "upstream" }
+    ],
+    "TRB-002": [
+      { "related_asset_id": "PMP-002", "related_asset_name": "Cooling Water Pump-2", "relation_type": "cooling_supply", "direction": "upstream" },
+      { "related_asset_id": "HEX-003", "related_asset_name": "Heat Exchanger-3 (Air Cooler)", "relation_type": "inlet_air_cooling", "direction": "upstream" }
+    ],
+    "BLR-005": [
+      { "related_asset_id": "PMP-004", "related_asset_name": "Feedwater Pump-4", "relation_type": "feedwater_supply", "direction": "upstream" },
+      { "related_asset_id": "HEX-001", "related_asset_name": "Heat Exchanger-1 (Condenser)", "relation_type": "steam_condensing", "direction": "downstream" }
+    ],
+    "BLR-006": [
+      { "related_asset_id": "PMP-004", "related_asset_name": "Feedwater Pump-4", "relation_type": "feedwater_supply", "direction": "upstream" },
+      { "related_asset_id": "HEX-001", "related_asset_name": "Heat Exchanger-1 (Condenser)", "relation_type": "steam_condensing", "direction": "downstream" }
+    ]
+  },
+  "topology": [
+    { "source": "PMP-003", "target": "COMP-001", "relationship": "SUPPLIES_COOLING_WATER" },
+    { "source": "PMP-003", "target": "COMP-002", "relationship": "SUPPLIES_COOLING_WATER" },
+    { "source": "PMP-001", "target": "COMP-003", "relationship": "SUPPLIES_COOLING_WATER" },
+    { "source": "PMP-001", "target": "TRB-001", "relationship": "SUPPLIES_COOLING_WATER" },
+    { "source": "PMP-002", "target": "COMP-004", "relationship": "SUPPLIES_COOLING_WATER" },
+    { "source": "PMP-002", "target": "TRB-002", "relationship": "SUPPLIES_COOLING_WATER" },
+    { "source": "PMP-005", "target": "COMP-001", "relationship": "SUPPLIES_LUBE_OIL" },
+    { "source": "PMP-005", "target": "COMP-002", "relationship": "SUPPLIES_LUBE_OIL" },
+    { "source": "PMP-005", "target": "COMP-003", "relationship": "SUPPLIES_LUBE_OIL" },
+    { "source": "PMP-005", "target": "COMP-004", "relationship": "SUPPLIES_LUBE_OIL" },
+    { "source": "PMP-004", "target": "BLR-005", "relationship": "SUPPLIES_FEEDWATER" },
+    { "source": "PMP-004", "target": "BLR-006", "relationship": "SUPPLIES_FEEDWATER" },
+    { "source": "HEX-002", "target": "COMP-001", "relationship": "COOLS_LUBE_OIL_FOR" },
+    { "source": "HEX-003", "target": "TRB-001", "relationship": "COOLS_INLET_AIR_FOR" },
+    { "source": "HEX-003", "target": "TRB-002", "relationship": "COOLS_INLET_AIR_FOR" },
+    { "source": "VLV-010", "target": "COMP-001", "relationship": "PROTECTS_VIA_RELIEF" },
+    { "source": "VLV-011", "target": "COMP-002", "relationship": "ISOLATES" },
+    { "source": "VLV-013", "target": "TRB-001", "relationship": "PROTECTS_FUEL_SAFETY" },
+    { "source": "VLV-015", "target": "PMP-005", "relationship": "PREVENTS_BACKFLOW_FOR" },
+    { "source": "BLR-005", "target": "HEX-001", "relationship": "SUPPLIES_STEAM_TO" },
+    { "source": "BLR-006", "target": "HEX-001", "relationship": "SUPPLIES_STEAM_TO" }
+  ]
+}

@@ -1,0 +1,71 @@
+# Implement LangGraph Subgraphs & Tool Wrappers
+
+This plan migrates the ADVAIT parallel agent execution layer from simple, synchronous Python classes inside the orchestrator node to compiled LangGraph subgraphs with wrapped API tools. This ensures full visual traceability, nested execution details, and tool input/output tracing within LangGraph Studio and LangSmith.
+
+---
+
+## User Review Required
+
+> [!IMPORTANT]
+> The change transitions agent execution from plain Python classes called within a single `execute_agent` node to separate, compiled `StateGraph` subgraphs. While subgraphs introduce additional visual structure, we will preserve the existing agent classes (e.g. `AlarmAgent`) so that their metadata and `build_payload` logic continue to work without breaking the Pre-Orchestration configuration or existing bindings.
+
+---
+
+## Proposed Changes
+
+### [Agent Schema definitions]
+
+#### [MODIFY] [schemas.py](file:///x:/TAS/advait-poc/assistant_api/agents/schemas.py)
+* Add `AgentState` TypedDict definition representing the common input/output structure for all agent subgraphs.
+
+### [Concrete Agent Subgraphs and Tool Wrappers]
+
+#### [MODIFY] [alarm_agent.py](file:///x:/TAS/advait-poc/assistant_api/agents/alarm_agent.py)
+* Wrap the mock database HTTP call with `@tool` from `langchain_core.tools`.
+* Define the `retrieve_alarms` and `format_alarms` nodes.
+* Compile and export `alarm_subgraph` using a `StateGraph(AgentState)`.
+
+#### [MODIFY] [trend_agent.py](file:///x:/TAS/advait-poc/assistant_api/agents/trend_agent.py)
+* Wrap the mock historian trends POST request as a traced `@tool`.
+* Define the `retrieve_trends` and `format_trends` nodes.
+* Compile and export `trend_subgraph`.
+
+#### [MODIFY] [document_agent.py](file:///x:/TAS/advait-poc/assistant_api/agents/document_agent.py)
+* Wrap the document search POST request as a traced `@tool`.
+* Define the `retrieve_documents` and `format_documents` nodes.
+* Compile and export `document_subgraph`.
+
+#### [MODIFY] [failure_agent.py](file:///x:/TAS/advait-poc/assistant_api/agents/failure_agent.py)
+* Wrap the failure modes database HTTP call as a traced `@tool`.
+* Define the `retrieve_failure_modes` and `format_failure_modes` nodes.
+* Compile and export `failure_subgraph`.
+
+#### [MODIFY] [asset_agent.py](file:///x:/TAS/advait-poc/assistant_api/agents/asset_agent.py)
+* Wrap the asset details API call as a traced `@tool`.
+* Define the `retrieve_asset_details` and `format_asset_details` nodes.
+* Compile and export `asset_subgraph`.
+
+#### [MODIFY] [__init__.py](file:///x:/TAS/advait-poc/assistant_api/agents/__init__.py)
+* Export the 5 new compiled subgraphs from the `assistant_api.agents` package.
+
+### [Orchestrator Integration]
+
+#### [MODIFY] [nodes.py](file:///x:/TAS/advait-poc/assistant_api/orchestrator/nodes.py)
+* Update `dispatch_agents` to return list of `Send` commands routed to the individual agent subgraphs (e.g. `Send("alarm_agent", subgraph_state)`).
+
+#### [MODIFY] [graph.py](file:///x:/TAS/advait-poc/assistant_api/orchestrator/graph.py)
+* Register the subgraphs as nodes on the parent workflow.
+* Connect each agent subgraph node to `join_results` so they fan-in dynamically.
+* Update conditional edges in `add_conditional_edges` to point to the specific agents.
+
+---
+
+## Verification Plan
+
+### Automated Tests
+* We can run the existing client integration script `python cli_agent.py` to verify that the query runs and returns the expected structured context.
+
+### Manual Verification
+1. Run `python cli_agent.py`.
+2. Input the query: `"Compressor-1 tripped three times in the last 72 hours. Each time, we followed the startup SOP, but the trips keep recurring. Are we compliant with the maintenance schedule? What does the failure mode database say about this pattern? Show me the pressure and vibration trends leading up to each trip, and tell me if there's a related incident report from last week."`
+3. Verify that the dynamic execution trace outputs results for `alarm_agent`, `trend_agent`, `document_agent`, and `failure_agent` subgraphs, and returns a successful evidence package.

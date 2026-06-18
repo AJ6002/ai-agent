@@ -1,0 +1,117 @@
+{
+  "incidents": [
+    {
+      "incident_id": "INC-2025-0042",
+      "asset_id": "COMP-001",
+      "title": "Compressor-1 Bearing Seizure — Nov 2025",
+      "severity": "CRITICAL",
+      "type": "UNPLANNED_SHUTDOWN",
+      "root_cause": "Bearing Wear / Insufficient Lubrication — Lube oil pump degraded beyond threshold at 38,000 hrs without overhaul.",
+      "contributing_factors": [
+        "Lube oil pump operating 8,000 hours beyond OEM recommended overhaul interval",
+        "Lube oil filter differential pressure not monitored continuously",
+        "No early warning set for gradual lube pressure decline over 3 weeks"
+      ],
+      "symptoms_detected": ["LOW_LUBE_PRESSURE", "HIGH_TEMPERATURE", "HIGH_VIBRATION"],
+      "resolution": "Replaced outboard bearing and lube oil pump. Updated lube pump inspection schedule to 25,000-hour intervals.",
+      "sop_followed": true,
+      "sop_id": "DOC-SOP-COMP-001",
+      "sop_outcome": "SOP followed but failure still occurred — lube pump degradation was root cause not addressed in SOP.",
+      "downtime_hours": 36.0,
+      "cost_usd": 88000,
+      "timestamp": "2025-11-12T14:33:00Z",
+      "resolved_at": "2025-11-14T02:33:00Z",
+      "reported_by": "USR-001",
+      "fm_ids_linked": ["FM-COMP-001", "FM-COMP-003"]
+    },
+    {
+      "incident_id": "INC-2025-0038",
+      "asset_id": "COMP-001",
+      "title": "Compressor-1 High Vibration — Coupling Misalignment",
+      "severity": "MAJOR",
+      "type": "DEGRADED_OPERATION",
+      "root_cause": "Shaft Misalignment — Thermal growth after maintenance re-assembly caused coupling misalignment.",
+      "contributing_factors": [
+        "Alignment not re-checked after hot re-start",
+        "Coupling bolts torqued incorrectly during maintenance"
+      ],
+      "symptoms_detected": ["HIGH_VIBRATION"],
+      "resolution": "Laser alignment performed. Coupling replaced and torqued to spec.",
+      "sop_followed": false,
+      "sop_id": "DOC-SOP-COMP-001",
+      "sop_outcome": "Alignment re-check after hot re-start was skipped — SOP deviation identified.",
+      "downtime_hours": 8.0,
+      "cost_usd": 11000,
+      "timestamp": "2025-09-03T09:15:00Z",
+      "resolved_at": "2025-09-03T17:15:00Z",
+      "reported_by": "USR-002",
+      "fm_ids_linked": ["FM-COMP-002"]
+    },
+    {
+      "incident_id": "INC-2026-0011",
+      "asset_id": "PMP-003",
+      "title": "Cooling Water Pump-3 Seal Failure",
+      "severity": "MAJOR",
+      "type": "UNPLANNED_SHUTDOWN",
+      "root_cause": "Mechanical Seal Failure — Dry running caused seal face damage.",
+      "contributing_factors": [
+        "Suction strainer blocked — caused cavitation",
+        "Strainer differential pressure transmitter out of service"
+      ],
+      "symptoms_detected": ["LOW_FLOW", "HIGH_TEMPERATURE"],
+      "resolution": "Mechanical seal replaced. Suction strainer cleaned. DP transmitter repaired.",
+      "sop_followed": true,
+      "sop_id": "DOC-SOP-PMP",
+      "sop_outcome": "SOP followed. Failure attributed to instrumentation gap not covered by SOP.",
+      "downtime_hours": 12.0,
+      "cost_usd": 18500,
+      "timestamp": "2026-03-18T11:00:00Z",
+      "resolved_at": "2026-03-18T23:00:00Z",
+      "reported_by": "USR-002",
+      "fm_ids_linked": ["FM-PMP-002"]
+    },
+    {
+      "incident_id": "INC-2026-0018",
+      "asset_id": "TRB-001",
+      "title": "Gas Turbine-1 EGT High — Fuel Nozzle Clogging",
+      "severity": "MAJOR",
+      "type": "DEGRADED_OPERATION",
+      "root_cause": "Combustor Degradation — Fuel nozzle partial clogging causing EGT spread.",
+      "contributing_factors": [
+        "Fuel quality below specification — elevated particulates",
+        "Fuel filter bypass valve partially open"
+      ],
+      "symptoms_detected": ["HIGH_TEMPERATURE"],
+      "resolution": "Fuel nozzle cleaned and recalibrated. Fuel filter integrity restored.",
+      "sop_followed": true,
+      "sop_id": "DOC-SOP-TRB",
+      "sop_outcome": "SOP followed. Fuel nozzle cleaning resolved anomaly.",
+      "downtime_hours": 6.0,
+      "cost_usd": 9500,
+      "timestamp": "2026-06-06T10:15:00Z",
+      "resolved_at": "2026-06-06T16:15:00Z",
+      "reported_by": "USR-001",
+      "fm_ids_linked": ["FM-TRB-001"]
+    },
+    {
+      "incident_id": "INC-2026-0022",
+      "asset_id": "COMP-002",
+      "title": "Compressor-2 Vibration Warning",
+      "severity": "MINOR",
+      "type": "ALARM_EVENT",
+      "root_cause": "Shaft Misalignment — Minor offset after restart from standby.",
+      "contributing_factors": ["Thermal transient during standby-to-running transition"],
+      "symptoms_detected": ["HIGH_VIBRATION"],
+      "resolution": "Vibration settled within 30 minutes. No intervention required. Monitoring frequency increased.",
+      "sop_followed": true,
+      "sop_id": "DOC-SOP-COMP-001",
+      "sop_outcome": "SOP followed. Self-recovering event.",
+      "downtime_hours": 0.0,
+      "cost_usd": 0,
+      "timestamp": "2026-06-05T08:12:00Z",
+      "resolved_at": "2026-06-05T08:45:00Z",
+      "reported_by": "USR-002",
+      "fm_ids_linked": ["FM-COMP-002"]
+    }
+  ]
+}

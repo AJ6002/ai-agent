@@ -1,0 +1,218 @@
+{
+  "limits": {
+    "COMP-001": [
+      { "tag_id": "COMP1_VIB", "parameter": "Outboard Bearing Vibration", "unit": "mm/s", "lo_lo": null, "lo": null, "hi": 5.0, "hi_hi": 7.5 },
+      { "tag_id": "COMP1_TEMP", "parameter": "Bearing Temperature", "unit": "°C", "lo_lo": null, "lo": null, "hi": 85.0, "hi_hi": 95.0 },
+      { "tag_id": "COMP1_LUBE_PRES", "parameter": "Lube Oil Pressure", "unit": "bar", "lo_lo": 0.8, "lo": 1.5, "hi": null, "hi_hi": null },
+      { "tag_id": "COMP1_DISCH_PRES", "parameter": "Discharge Pressure", "unit": "bar", "lo_lo": null, "lo": 4.0, "hi": 12.0, "hi_hi": 13.5 }
+    ],
+    "COMP-002": [
+      { "tag_id": "COMP2_VIB", "parameter": "Outboard Bearing Vibration", "unit": "mm/s", "lo_lo": null, "lo": null, "hi": 5.0, "hi_hi": 7.5 },
+      { "tag_id": "COMP2_TEMP", "parameter": "Bearing Temperature", "unit": "°C", "lo_lo": null, "lo": null, "hi": 85.0, "hi_hi": 95.0 }
+    ],
+    "PMP-003": [
+      { "tag_id": "PMP3_FLOW", "parameter": "Cooling Water Flow", "unit": "m³/h", "lo_lo": 50.0, "lo": 100.0, "hi": null, "hi_hi": null },
+      { "tag_id": "PMP3_PRES", "parameter": "Discharge Pressure", "unit": "bar", "lo_lo": null, "lo": 2.0, "hi": 8.0, "hi_hi": null },
+      { "tag_id": "PMP3_MOTOR_TEMP", "parameter": "Motor Winding Temperature", "unit": "°C", "lo_lo": null, "lo": null, "hi": 120.0, "hi_hi": 140.0 }
+    ]
+  },
+  "active_alarms": {
+    "COMP-001": [
+      {
+        "alarm_id": "ALM-EVT-90421",
+        "alarm_code": "ALM-VIB-HI",
+        "asset_id": "COMP-001",
+        "tag_id": "COMP1_VIB",
+        "description": "Vibration High — Outboard Bearing",
+        "severity": "warning",
+        "state": "active",
+        "triggered_at": "2026-06-07T21:44:30Z",
+        "acknowledged": false,
+        "acknowledged_by": null,
+        "value_at_trigger": 5.3,
+        "limit": 5.0,
+        "unit": "mm/s"
+      }
+    ],
+    "COMP-002": [],
+    "PMP-003": [],
+    "TRB-001": [],
+    "BLR-005": []
+  },
+  "history": {
+    "COMP-001": [
+      {
+        "alarm_id": "ALM-EVT-90418",
+        "alarm_code": "ALM-LUBE-LO",
+        "asset_id": "COMP-001",
+        "tag_id": "COMP1_LUBE_PRES",
+        "description": "Lube Oil Pressure Low",
+        "severity": "warning",
+        "state": "cleared",
+        "triggered_at": "2026-06-07T21:38:15Z",
+        "cleared_at": "2026-06-07T21:40:02Z",
+        "value_at_trigger": 1.4,
+        "limit": 1.5,
+        "unit": "bar"
+      },
+      {
+        "alarm_id": "ALM-EVT-90419",
+        "alarm_code": "ALM-TEMP-HI",
+        "asset_id": "COMP-001",
+        "tag_id": "COMP1_TEMP",
+        "description": "Bearing Temperature High",
+        "severity": "warning",
+        "state": "cleared",
+        "triggered_at": "2026-06-07T21:42:10Z",
+        "cleared_at": null,
+        "value_at_trigger": 87.2,
+        "limit": 85.0,
+        "unit": "°C"
+      },
+      {
+        "alarm_id": "ALM-EVT-90420",
+        "alarm_code": "ALM-VIB-HI",
+        "asset_id": "COMP-001",
+        "tag_id": "COMP1_VIB",
+        "description": "Vibration High — Outboard Bearing",
+        "severity": "warning",
+        "state": "cleared",
+        "triggered_at": "2026-06-07T21:44:30Z",
+        "cleared_at": null,
+        "value_at_trigger": 5.3,
+        "limit": 5.0,
+        "unit": "mm/s"
+      },
+      {
+        "alarm_id": "ALM-EVT-90421",
+        "alarm_code": "ALM-VIB-HIHI",
+        "asset_id": "COMP-001",
+        "tag_id": "COMP1_VIB",
+        "description": "Vibration High-High — TRIP",
+        "severity": "critical",
+        "state": "active",
+        "triggered_at": "2026-06-07T21:47:10Z",
+        "cleared_at": null,
+        "value_at_trigger": 9.4,
+        "limit": 7.5,
+        "unit": "mm/s"
+      }
+    ],
+    "COMP-002": [
+      {
+        "alarm_id": "ALM-EVT-90450",
+        "alarm_code": "ALM-VIB-HI",
+        "asset_id": "COMP-002",
+        "tag_id": "COMP2_VIB",
+        "description": "Vibration High — Outboard Bearing",
+        "severity": "warning",
+        "state": "cleared",
+        "triggered_at": "2026-06-05T08:12:00Z",
+        "cleared_at": "2026-06-05T08:45:00Z",
+        "value_at_trigger": 5.2,
+        "limit": 5.0,
+        "unit": "mm/s"
+      }
+    ],
+    "PMP-003": [
+      {
+        "alarm_id": "ALM-EVT-80301",
+        "alarm_code": "ALM-PMP-FLOW-LO",
+        "asset_id": "PMP-003",
+        "tag_id": "PMP3_FLOW",
+        "description": "Cooling Water Flow Low",
+        "severity": "warning",
+        "state": "cleared",
+        "triggered_at": "2026-06-05T14:22:00Z",
+        "cleared_at": "2026-06-05T14:35:00Z",
+        "value_at_trigger": 88.0,
+        "limit": 100.0,
+        "unit": "m³/h"
+      }
+    ],
+    "TRB-001": [
+      {
+        "alarm_id": "ALM-EVT-70401",
+        "alarm_code": "ALM-TRB-TEMP-HI",
+        "asset_id": "TRB-001",
+        "tag_id": "TRB1_EGT",
+        "description": "Exhaust Gas Temperature High",
+        "severity": "warning",
+        "state": "cleared",
+        "triggered_at": "2026-06-06T10:15:00Z",
+        "cleared_at": "2026-06-06T10:45:00Z",
+        "value_at_trigger": 655.0,
+        "limit": 650.0,
+        "unit": "°C"
+      }
+    ],
+    "BLR-005": []
+  },
+  "trips": {
+    "COMP-001": [
+      {
+        "trip_id": "TRIP-EVT-4021",
+        "asset_id": "COMP-001",
+        "trip_type": "safety_shutdown",
+        "trigger_alarm_id": "ALM-EVT-90421",
+        "trigger_alarm_code": "ALM-VIB-HIHI",
+        "trigger_parameter": "COMP1_VIB",
+        "trigger_value": 9.4,
+        "trigger_limit": 7.5,
+        "trigger_unit": "mm/s",
+        "triggered_at": "2026-06-07T21:47:10Z",
+        "machine_state_before": "running",
+        "machine_state_after": "tripped",
+        "auto_reset": false,
+        "reset_at": null,
+        "reset_by": null
+      }
+    ],
+    "COMP-002": [],
+    "PMP-003": [],
+    "TRB-001": [],
+    "BLR-005": []
+  },
+  "sequences": {
+    "COMP-001": {
+      "reference_event": {
+        "trip_id": "TRIP-EVT-4021",
+        "triggered_at": "2026-06-07T21:47:10Z"
+      },
+      "sequence": [
+        {
+          "timestamp": "2026-06-07T21:38:15Z",
+          "offset_seconds": -535,
+          "event_type": "alarm",
+          "alarm_code": "ALM-LUBE-LO",
+          "description": "Lube Oil Pressure Low",
+          "severity": "warning"
+        },
+        {
+          "timestamp": "2026-06-07T21:42:10Z",
+          "offset_seconds": -300,
+          "event_type": "alarm",
+          "alarm_code": "ALM-TEMP-HI",
+          "description": "Bearing Temperature High",
+          "severity": "warning"
+        },
+        {
+          "timestamp": "2026-06-07T21:44:30Z",
+          "offset_seconds": -160,
+          "event_type": "alarm",
+          "alarm_code": "ALM-VIB-HI",
+          "description": "Vibration High",
+          "severity": "warning"
+        },
+        {
+          "timestamp": "2026-06-07T21:47:10Z",
+          "offset_seconds": 0,
+          "event_type": "trip",
+          "alarm_code": "ALM-VIB-HIHI",
+          "description": "Vibration High-High — TRIP",
+          "severity": "critical"
+        }
+      ]
+    }
+  }
+}

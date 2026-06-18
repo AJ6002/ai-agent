@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "advait_orchestrator": "./assistant_api/orchestrator/graph.py:graph"
+  },
+  "env": ".env"
+}

@@ -1,0 +1,165 @@
+{
+  "work_orders": [
+    {
+      "wo_id": "WO-90101",
+      "asset_id": "COMP-001",
+      "type": "Lube Oil Filter Replacement",
+      "status": "Closed",
+      "description": "Scheduled lube oil filter replacement. Filter differential pressure exceeded 0.4 bar.",
+      "priority": "medium",
+      "created_at": "2026-06-03T06:00:00Z",
+      "completed_at": "2026-06-03T14:00:00Z",
+      "assigned_to": "Technician Amit Singh",
+      "cost_usd": 800
+    },
+    {
+      "wo_id": "WO-90102",
+      "asset_id": "COMP-001",
+      "type": "Bearing Inspection",
+      "status": "Closed",
+      "description": "Post-trip bearing inspection. Outboard bearing clearance measured at 0.18mm — exceeded 0.15mm limit. Bearing replaced.",
+      "priority": "critical",
+      "created_at": "2026-06-08T06:00:00Z",
+      "completed_at": "2026-06-09T20:00:00Z",
+      "assigned_to": "Technician Ravi Kumar",
+      "cost_usd": 12500
+    },
+    {
+      "wo_id": "WO-90103",
+      "asset_id": "COMP-001",
+      "type": "Vibration Survey",
+      "status": "In Progress",
+      "description": "Scheduled vibration survey following elevated baseline readings.",
+      "priority": "high",
+      "created_at": "2026-06-14T08:00:00Z",
+      "completed_at": null,
+      "assigned_to": "Engineer Suresh Patel",
+      "cost_usd": null
+    },
+    {
+      "wo_id": "WO-90201",
+      "asset_id": "COMP-002",
+      "type": "Bearing Replacement",
+      "status": "Closed",
+      "description": "Preventive bearing replacement at 38,000 operating hours.",
+      "priority": "medium",
+      "created_at": "2026-04-08T07:00:00Z",
+      "completed_at": "2026-04-10T18:00:00Z",
+      "assigned_to": "Technician Ravi Kumar",
+      "cost_usd": 9800
+    },
+    {
+      "wo_id": "WO-90202",
+      "asset_id": "COMP-002",
+      "type": "Alignment Check",
+      "status": "Closed",
+      "description": "Laser alignment check after vibration warning. Minor misalignment corrected.",
+      "priority": "high",
+      "created_at": "2026-06-05T14:00:00Z",
+      "completed_at": "2026-06-05T20:00:00Z",
+      "assigned_to": "Engineer Suresh Patel",
+      "cost_usd": 1200
+    },
+    {
+      "wo_id": "WO-90301",
+      "asset_id": "COMP-003",
+      "type": "Lube Oil Filter Replacement",
+      "status": "Closed",
+      "description": "Scheduled lube oil filter replacement at 22,000 hours.",
+      "priority": "medium",
+      "created_at": "2026-03-01T08:00:00Z",
+      "completed_at": "2026-03-01T12:00:00Z",
+      "assigned_to": "Technician Amit Singh",
+      "cost_usd": 800
+    },
+    {
+      "wo_id": "WO-90401",
+      "asset_id": "COMP-004",
+      "type": "Overhaul",
+      "status": "In Progress",
+      "description": "Planned 15,000-hour overhaul: bearing replacement, seal renewal, coupling inspection.",
+      "priority": "high",
+      "created_at": "2026-06-10T07:00:00Z",
+      "completed_at": null,
+      "assigned_to": "Technician Ravi Kumar",
+      "cost_usd": null
+    },
+    {
+      "wo_id": "WO-80301",
+      "asset_id": "PMP-003",
+      "type": "Mechanical Seal Replacement",
+      "status": "Closed",
+      "description": "Seal failure after flow reduction event. Mechanical seal replaced.",
+      "priority": "critical",
+      "created_at": "2026-03-15T09:00:00Z",
+      "completed_at": "2026-03-16T17:00:00Z",
+      "assigned_to": "Technician Amit Singh",
+      "cost_usd": 3200
+    },
+    {
+      "wo_id": "WO-80302",
+      "asset_id": "PMP-003",
+      "type": "Impeller Inspection",
+      "status": "Closed",
+      "description": "Visual inspection of impeller after flow anomaly. Minor erosion noted.",
+      "priority": "medium",
+      "created_at": "2026-05-20T10:00:00Z",
+      "completed_at": "2026-05-20T14:00:00Z",
+      "assigned_to": "Technician Ravi Kumar",
+      "cost_usd": 600
+    },
+    {
+      "wo_id": "WO-70101",
+      "asset_id": "TRB-001",
+      "type": "Hot Section Inspection",
+      "status": "Closed",
+      "description": "Borescope inspection of combustor and turbine blades. No cracks found.",
+      "priority": "high",
+      "created_at": "2026-01-18T07:00:00Z",
+      "completed_at": "2026-01-20T18:00:00Z",
+      "assigned_to": "OEM Engineer (GE Power)",
+      "cost_usd": 45000
+    },
+    {
+      "wo_id": "WO-70201",
+      "asset_id": "TRB-002",
+      "type": "Fuel Nozzle Cleaning",
+      "status": "Closed",
+      "description": "Fuel nozzle cleaning after EGT spread deviation detected.",
+      "priority": "medium",
+      "created_at": "2026-03-08T08:00:00Z",
+      "completed_at": "2026-03-10T17:00:00Z",
+      "assigned_to": "OEM Engineer (GE Power)",
+      "cost_usd": 8500
+    },
+    {
+      "wo_id": "WO-50101",
+      "asset_id": "BLR-005",
+      "type": "Chemical Cleaning",
+      "status": "Closed",
+      "description": "Boiler tube descaling using citric acid solution.",
+      "priority": "medium",
+      "created_at": "2026-02-25T07:00:00Z",
+      "completed_at": "2026-02-28T18:00:00Z",
+      "assigned_to": "Technician Suresh Patel",
+      "cost_usd": 7500
+    }
+  ],
+  "schedules": {
+    "COMP-001": [
+      { "wo_id": "WO-90104-PLAN", "type": "Vibration Bearing Replacement", "status": "Planned", "scheduled_date": "2026-07-15", "overdue": false, "description": "Preventive replacement at 45,000 hours." }
+    ],
+    "COMP-002": [
+      { "wo_id": "WO-90203-PLAN", "type": "Lube Oil Filter Replacement", "status": "Planned", "scheduled_date": "2026-08-10", "overdue": false, "description": "Scheduled filter change." }
+    ],
+    "COMP-003": [
+      { "wo_id": "WO-90302-PLAN", "type": "Vibration Survey", "status": "Planned", "scheduled_date": "2026-09-01", "overdue": false, "description": "Annual vibration survey." }
+    ],
+    "TRB-001": [
+      { "wo_id": "WO-70102-PLAN", "type": "Combustion Inspection", "status": "Planned", "scheduled_date": "2026-07-20", "overdue": false, "description": "Scheduled 56,000-hour combustion inspection." }
+    ],
+    "PMP-003": [
+      { "wo_id": "WO-80303-PLAN", "type": "Impeller Replacement", "status": "Overdue", "scheduled_date": "2026-06-01", "overdue": true, "description": "Impeller replacement overdue by 14 days based on erosion inspection." }
+    ]
+  }
+}

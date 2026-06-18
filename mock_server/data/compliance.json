@@ -1,0 +1,96 @@
+{
+  "compliance_checks": [
+    {
+      "check_id": "COMPL-COMP001-001",
+      "asset_id": "COMP-001",
+      "sop_id": "DOC-SOP-COMP-001",
+      "sop_title": "Compressor Maintenance & Operating Procedure",
+      "sop_section": "12.4 — Lubrication System Checks",
+      "operator_id": "USR-002",
+      "operator_name": "Priya Sharma",
+      "timestamp": "2026-06-07T06:00:00Z",
+      "status": "PASSED",
+      "deviations": [],
+      "notes": "All lube pressures within spec at start of shift. Lube oil level verified."
+    },
+    {
+      "check_id": "COMPL-COMP001-002",
+      "asset_id": "COMP-001",
+      "sop_id": "DOC-SOP-COMP-001",
+      "sop_title": "Compressor Maintenance & Operating Procedure",
+      "sop_section": "8.2 — Vibration Troubleshooting",
+      "operator_id": "USR-002",
+      "operator_name": "Priya Sharma",
+      "timestamp": "2026-06-07T22:10:00Z",
+      "status": "PASSED_WITH_DEVIATION",
+      "deviations": [
+        {
+          "step": "Step 3 — Notify shift engineer immediately upon vibration HI alarm",
+          "expected": "Notify within 5 minutes of alarm trigger",
+          "actual": "Notification delayed by 23 minutes",
+          "reason": "Operator on field inspection when alarm triggered"
+        }
+      ],
+      "notes": "SOP followed after initial response delay. Trip occurred before corrective action could be completed."
+    },
+    {
+      "check_id": "COMPL-COMP001-003",
+      "asset_id": "COMP-001",
+      "sop_id": "DOC-SOP-COMP-001",
+      "sop_title": "Compressor Maintenance & Operating Procedure",
+      "sop_section": "8.2 — Vibration Troubleshooting",
+      "operator_id": "USR-001",
+      "operator_name": "Rajesh Kumar",
+      "timestamp": "2026-06-08T04:00:00Z",
+      "status": "PASSED",
+      "deviations": [],
+      "notes": "Post-trip SOP executed correctly. Field inspection completed. Maintenance team briefed."
+    },
+    {
+      "check_id": "COMPL-COMP002-001",
+      "asset_id": "COMP-002",
+      "sop_id": "DOC-SOP-COMP-001",
+      "sop_title": "Compressor Maintenance & Operating Procedure",
+      "sop_section": "8.2 — Vibration Troubleshooting",
+      "operator_id": "USR-002",
+      "operator_name": "Priya Sharma",
+      "timestamp": "2026-06-05T08:30:00Z",
+      "status": "PASSED",
+      "deviations": [],
+      "notes": "Vibration warning handled per SOP. Alarm auto-cleared. Monitoring increased."
+    },
+    {
+      "check_id": "COMPL-PMP003-001",
+      "asset_id": "PMP-003",
+      "sop_id": "DOC-SOP-PMP",
+      "sop_title": "Cooling Water Pump SOP",
+      "sop_section": "3.2 — Low Flow Response Procedure",
+      "operator_id": "USR-002",
+      "operator_name": "Priya Sharma",
+      "timestamp": "2026-06-05T14:25:00Z",
+      "status": "PASSED",
+      "deviations": [],
+      "notes": "Low flow response SOP followed correctly. Strainer checked, discharge valve verified open."
+    },
+    {
+      "check_id": "COMPL-PMP003-002",
+      "asset_id": "PMP-003",
+      "sop_id": "DOC-SOP-PMP",
+      "sop_title": "Cooling Water Pump SOP",
+      "sop_section": "3.2 — Low Flow Response Procedure",
+      "operator_id": "USR-001",
+      "operator_name": "Rajesh Kumar",
+      "timestamp": "2026-03-18T11:15:00Z",
+      "status": "FAILED",
+      "deviations": [
+        {
+          "step": "Step 2 — Check suction strainer differential pressure",
+          "expected": "dP transmitter reading available",
+          "actual": "Transmitter out of service — reading unavailable",
+          "reason": "Instrument failure not flagged in pre-shift handover"
+        }
+      ],
+      "notes": "SOP could not be fully executed due to instrumentation gap. Incident raised."
+    }
+  ]
+}

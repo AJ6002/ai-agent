@@ -1,0 +1,76 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "CHK-SOP-COMP-001-P08-S02",
+      "document_id": "DOC-SOP-COMP-001",
+      "document_title": "Compressor Maintenance & Operating Procedure",
+      "document_type": "SOP",
+      "file_name": "compressor_sop_v3.pdf",
+      "page": 8,
+      "section": "8.2 — Vibration Troubleshooting",
+      "text": "If vibration exceeds 5.0 mm/s on the outboard bearing, inspect bearing housing and replace seal if clearance exceeds 0.15 mm. Check lubrication pump discharge pressure — it should read above 1.5 bar. If lube pressure is low, inspect the oil filter for blockage and verify oil reservoir level.",
+      "asset_scope": ["COMP-001", "COMP-002"],
+      "keywords": ["vibration", "bearing", "lubrication", "outboard", "seal"]
+    },
+    {
+      "chunk_id": "CHK-OEM-COMP-P42-S05",
+      "document_id": "DOC-OEM-COMP",
+      "document_title": "OEM Compressor Technical Manual",
+      "document_type": "OEM Manual",
+      "file_name": "oem_compressor_manual.pdf",
+      "page": 42,
+      "section": "5.3 — Bearing Replacement Interval",
+      "text": "Recommended bearing replacement interval is every 40,000 operating hours or when vibration levels consistently exceed 4.0 mm/s RMS. Early replacement should be considered if bearing temperature frequently exceeds 85°C during steady-state operation.",
+      "asset_scope": ["COMP-001", "COMP-002"],
+      "keywords": ["bearing", "replacement", "operating hours", "vibration", "temperature"]
+    },
+    {
+      "chunk_id": "CHK-SOP-COMP-001-P12-S04",
+      "document_id": "DOC-SOP-COMP-001",
+      "document_title": "Compressor Maintenance & Operating Procedure",
+      "document_type": "SOP",
+      "file_name": "compressor_sop_v3.pdf",
+      "page": 12,
+      "section": "12.4 — Lubrication System Checks",
+      "text": "During routine rounds, verify lube oil pressure is above 2.0 bar. If pressure drops below 1.5 bar, raise a maintenance notification immediately. Low lube oil pressure combined with rising bearing temperature indicates potential pump degradation or filter blockage.",
+      "asset_scope": ["COMP-001", "COMP-002"],
+      "keywords": ["lubrication", "lube oil", "pressure", "pump", "filter", "maintenance"]
+    },
+    {
+      "chunk_id": "CHK-FMEA-COMP-P05-S01",
+      "document_id": "DOC-FMEA-COMP",
+      "document_title": "Compressor FMEA Analysis Report",
+      "document_type": "FMEA Report",
+      "file_name": "comp_fmea_2025.pdf",
+      "page": 5,
+      "section": "3.1 — Bearing Failure Modes",
+      "text": "Bearing failure is the most common cause of unplanned compressor shutdowns in this facility, accounting for 62% of unplanned trips in 2024–2025. Primary contributing factors identified: lubrication inadequacy (48%), contamination (27%), fatigue (25%). Units exceeding 40,000 operating hours without bearing inspection show 3.2x higher failure probability.",
+      "asset_scope": ["COMP-001"],
+      "keywords": ["bearing", "failure", "trip", "lubrication", "contamination", "fatigue", "operating hours"]
+    },
+    {
+      "chunk_id": "CHK-SOP-PMP-P06-S03",
+      "document_id": "DOC-SOP-PMP",
+      "document_title": "Cooling Water Pump SOP",
+      "document_type": "SOP",
+      "file_name": "cwp_sop_v2.pdf",
+      "page": 6,
+      "section": "3.2 — Low Flow Response Procedure",
+      "text": "If cooling water flow drops below 100 m³/h, check suction strainer differential pressure. If dP exceeds 0.3 bar, initiate strainer cleaning procedure. Also verify discharge valve is fully open. If flow remains low after these checks, isolate and inspect impeller for erosion or blockage.",
+      "asset_scope": ["PMP-003"],
+      "keywords": ["flow", "cooling water", "strainer", "impeller", "pump", "low flow"]
+    },
+    {
+      "chunk_id": "CHK-SOP-TRB-P10-S01",
+      "document_id": "DOC-SOP-TRB",
+      "document_title": "Gas Turbine Operating SOP",
+      "document_type": "SOP",
+      "file_name": "gas_turbine_sop.pdf",
+      "page": 10,
+      "section": "10.1 — EGT Deviation Troubleshooting",
+      "text": "If Exhaust Gas Temperature (EGT) exceeds 650°C, inspect the combustion liner and verify nozzle alignment. Ensure shaft speed is maintained within nominal RPM range (14,000–14,500). If EGT remains elevated, initiate manual shutdown and notify shift lead.",
+      "asset_scope": ["TRB-001"],
+      "keywords": ["egt", "exhaust gas", "temperature", "nozzle", "combustion", "turbine"]
+    }
+  ]
+}

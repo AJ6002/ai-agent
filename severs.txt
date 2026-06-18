@@ -1,0 +1,2 @@
+uvicorn assistant_api.main:app --port 8000
+uvicorn mock_server.main:app --port 8001

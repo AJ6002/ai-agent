@@ -1,0 +1,92 @@
+{
+  "failure_modes": [
+    {
+      "fm_id": "FM-COMP-001",
+      "asset_type": "Compressor",
+      "failure_mode": "Bearing Wear / Fatigue",
+      "symptoms": ["HIGH_VIBRATION", "HIGH_TEMPERATURE"],
+      "rpn": 320,
+      "causes": ["Insufficient lubrication", "Bearing fatigue due to operating hours", "Contaminated lube oil"],
+      "effects": ["Excessive vibration", "Elevated bearing temperature", "Compressor trip on HI-HI vibration"],
+      "recommended_actions": [
+        "Inspect bearing clearance",
+        "Check lubrication pressure and oil quality",
+        "Review operating hours since last bearing replacement"
+      ]
+    },
+    {
+      "fm_id": "FM-COMP-002",
+      "asset_type": "Compressor",
+      "failure_mode": "Shaft Misalignment",
+      "symptoms": ["HIGH_VIBRATION"],
+      "rpn": 180,
+      "causes": ["Thermal growth", "Foundation settlement", "Improper alignment after maintenance"],
+      "effects": ["Elevated vibration at 1x and 2x running speed", "Coupling wear"],
+      "recommended_actions": ["Schedule laser alignment check", "Review coupling condition"]
+    },
+    {
+      "fm_id": "FM-COMP-003",
+      "asset_type": "Compressor",
+      "failure_mode": "Lube Oil System Failure",
+      "symptoms": ["LOW_LUBE_PRESSURE", "HIGH_TEMPERATURE"],
+      "rpn": 280,
+      "causes": ["Lube oil pump degradation", "Oil filter blockage", "Oil level low"],
+      "effects": ["Bearing temperature rise", "Reduced lubrication film thickness"],
+      "recommended_actions": [
+        "Check lube oil pump discharge pressure",
+        "Inspect oil filter differential pressure",
+        "Verify oil level in reservoir"
+      ]
+    },
+    {
+      "fm_id": "FM-COMP-004",
+      "asset_type": "Compressor",
+      "failure_mode": "Fouling / Blockage",
+      "symptoms": ["HIGH_DISCHARGE_PRESSURE", "LOW_FLOW"],
+      "rpn": 150,
+      "causes": ["Inlet filter fouling", "Impeller deposits", "Process fluid contamination"],
+      "effects": ["Increased discharge pressure", "Reduced throughput"],
+      "recommended_actions": ["Inspect inlet filter and impeller", "Schedule cleaning or replacement"]
+    },
+    {
+      "fm_id": "FM-PMP-001",
+      "asset_type": "Pump",
+      "failure_mode": "Impeller Erosion",
+      "symptoms": ["LOW_FLOW", "HIGH_VIBRATION"],
+      "rpn": 200,
+      "causes": ["Abrasive particles in fluid", "Cavitation", "Extended operation beyond design point"],
+      "effects": ["Flow reduction", "Increased vibration"],
+      "recommended_actions": ["Inspect impeller", "Check NPSH conditions", "Verify suction strainer condition"]
+    },
+    {
+      "fm_id": "FM-PMP-002",
+      "asset_type": "Pump",
+      "failure_mode": "Mechanical Seal Failure",
+      "symptoms": ["LOW_FLOW", "HIGH_TEMPERATURE"],
+      "rpn": 240,
+      "causes": ["Dry running", "Seal wear", "Thermal shock"],
+      "effects": ["Fluid leakage", "Flow reduction", "Motor overload"],
+      "recommended_actions": ["Replace mechanical seal", "Inspect seal flush system"]
+    },
+    {
+      "fm_id": "FM-TRB-001",
+      "asset_type": "Gas Turbine",
+      "failure_mode": "Combustor Degradation / Nozzle Clogging",
+      "symptoms": ["HIGH_TEMPERATURE"],
+      "rpn": 210,
+      "causes": ["Thermal fatigue", "Fuel contamination", "Nozzle misalignment"],
+      "effects": ["EGT deviation", "Reduced turbine efficiency", "Unplanned thermal trip"],
+      "recommended_actions": ["Inspect combustor basket and fuel nozzles", "Perform nozzle flow calibration"]
+    },
+    {
+      "fm_id": "FM-BLR-001",
+      "asset_type": "Boiler",
+      "failure_mode": "Tube Scaling / Fouling",
+      "symptoms": ["LOW_PRESSURE"],
+      "rpn": 260,
+      "causes": ["Poor feed water chemistry treatment", "Mineral deposition on tubes"],
+      "effects": ["Efficiency drop", "Localized hot spots", "Tube rupture risk"],
+      "recommended_actions": ["Check feed water chemical dosing parameters", "Schedule chemical cleaning of boiler tubes"]
+    }
+  ]
+}
